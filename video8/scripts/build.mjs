@@ -156,11 +156,15 @@ const AIR = [[260, 452], [560, 452], [640, 448], [760, 440], [850, 470], [880, 5
     for (let k = 0; k < 11; k++) cil += `<path d="M${x + 30 + k * 26} 600 q-8 -30 4 -62" stroke="#FBCFE8" stroke-width="7" fill="none" stroke-linecap="round"/>`;
     s += `<g class="cilD">${cil}</g><rect x="${x}" y="590" width="320" height="560" rx="60" fill="#F4B6C8" stroke="#E07A9A" stroke-width="8"/>
       <ellipse cx="${x + 160}" cy="830" rx="70" ry="58" fill="#9D4EDD"/><ellipse cx="${x + 140}" cy="812" rx="18" ry="12" fill="#C4B5FD" opacity=".7"/>`;
+    if (i === 1 || i === 3) s += `<rect id="infD${i}" x="${x}" y="590" width="320" height="560" rx="60" fill="#EF4444" opacity="0"/>`;
     if (i === 2) s += `<rect id="infD" x="${x}" y="590" width="320" height="560" rx="60" fill="#EF4444" opacity="0"/>`;
   }
   // virus que baixen
   const vs = [[790, 560, 46], [300, 300, 34], [1450, 250, 40]];
   vs.forEach(([x, y, r], i) => { s += `<g transform="translate(${x} ${y - 700})"><g id="vD${i}">${A.virus(r)}</g></g>`; });
+  // propagació: virus nous que surten de la cèl·lula i infecten les veïnes
+  for (let k = 0; k < 8; k++) s += `<g transform="translate(${760 + (k % 4) * 30} ${760})"><g id="vDx${k}" opacity="0">${A.virus(22)}</g></g>`;
+  for (let k = 0; k < 8; k++) s += popG(`vDy${k}`, (k < 4 ? 400 : 1060) + (k % 2) * 90, 720 + (Math.floor(k / 2) % 2) * 100, A.virus(20));
   for (let k = 0; k < 6; k++) s += popG(`vDn${k}`, 700 + (k % 3) * 90, 700 + Math.floor(k / 3) * 90 + (k % 2) * 30, A.virus(20));
   HTML.push(scene("scD", s));
   J(`show("scD",32.75,0.5); hide("scC",33.3,0.05);`);
@@ -171,7 +175,13 @@ const AIR = [[260, 452], [560, 452], [640, 448], [760, 440], [850, 470], [880, 5
      $$("#scD .spk").forEach((g,i)=>tl.to(g,{rotation:i%2?90:-90,svgOrigin:"0 0",duration:12,ease:"none"},32.8));
      $$("#scD .cilD").forEach((g,i)=>tl.to(g,{x:6,duration:.5,yoyo:true,repeat:23,ease:"sine.inOut"},32.8+i*.08));
      cam("scD-cam",33.0,3.4,800,700,1.35,"sine.inOut");`);
-  J(`card("cDia0",36.55,40.3); card("cAct2",40.5,44.75);`);
+  J(`cam("scD-cam",37.0,4.0,960,600,1.0,"sine.inOut");
+     for(let k=0;k<8;k++){ const tx=(k<4?-380:280)+(k%2)*60, t=37.4+k*.25;
+       tl.set("#vDx"+k,{opacity:1},t);
+       tl.to("#vDx"+k,{keyframes:[{x:tx*0.5,y:-260-(k%3)*30,duration:.9,ease:"power2.out"},{x:tx,y:-40+(k%3)*40,duration:1.1,ease:"power1.inOut"}]},t);
+       tl.to("#vDx"+k,{opacity:0,duration:.3},t+2.0); }
+     tl.to("#infD1",{opacity:.45,duration:.8},40.0); tl.to("#infD3",{opacity:.45,duration:.8},40.6);
+     for(let k=0;k<8;k++) pop("vDy"+k,40.6+k*.3,1);`);
 }
 
 // =====================================================================
@@ -288,7 +298,7 @@ const AIR = [[260, 452], [560, 452], [640, 448], [760, 440], [850, 470], [880, 5
      rot("#pauH-armL",95.3,.5,10); rot("#pauH-foreL",95.3,.5,-6); rot("#pauH-armR",95.3,.5,-10); rot("#pauH-foreR",95.3,.5,6);
      tl.to(["#mareH-browL","#mareH-browR"],{y:-7,duration:.3},94.6);
      bub("bH2",95.15,99.45); talk("mareH",95.3,98.3); rot("#mareH-armL",95.6,.5,35); rot("#mareH-foreL",95.6,.5,-20);`);
-  J(`card("cAct3",99.55,101.35);`);
+
   blinks("pauH", [87.9, 92.6, 96.5, 98.4]);
   blinks("mareH", [93.0, 97.6]);
 }
@@ -307,7 +317,8 @@ const AIR = [[260, 452], [560, 452], [640, 448], [760, 440], [850, 470], [880, 5
   s += popG("monVir", 1680, 498, `<rect x="-164" y="-102" width="328" height="204" fill="#F1F5F9"/>${A.virus(56)}`, 1);
   s += `<rect id="monOff" x="1516" y="396" width="328" height="204" rx="8" fill="#0F172A"/>`;
   HTML.push(scene("scJ", s));
-  J(`show("scJ",101.2,0.05); hide("scH",101.4,0.05); sick("pauJ",101.1,0.01);
+  J(`show("scJ",99.5,0.6); hide("scH",100.2,0.05); sick("pauJ",99.4,0.01);
+     tl.set("#scJ-cam",{x:960-900*1.18,y:540-560*1.18,scale:1.18},99.4); cam("scJ-cam",99.5,2.2,960,540,1.0,"sine.inOut");
      gsap.set(".pauJ-iris",{x:6}); gsap.set(".mareJ-iris",{x:6}); gsap.set(".metgeJ-iris",{x:-6});`);
   bubble("bJ1", 1130, 24, 700, "Bon dia, Pau. Explica'm, quan van començar els símptomes?", 1300, 215);
   bubble("bJ2", 300, 24, 960, "Pel que m'expliques i pels símptomes que presentes, sospitem que podria ser xarampió. Cal fer les proves corresponents per confirmar-ho.", 1235, 300);
@@ -447,12 +458,7 @@ ovl += `<div class="chip" id="kXar" style="left:50%;top:70px">XARAMPIÓ</div>`;
 ovl += `<div class="chip" id="kInc" style="left:410px;top:700px">INCUBACIÓ</div>`;
 ovl += `<div class="chip pink" id="kKop" style="left:50%;top:930px">Taques de Koplik</div>`;
 ovl += `<div class="chip red" id="kErup" style="left:50%;top:70px">Erupció</div>`;
-ovl += `<div class="tag" id="tAct1">ACTE 1 · <span>El contagi</span></div>`;
-ovl += `<div class="card" id="cDia0"><div class="big">DIA 0</div></div>`;
-ovl += `<div class="card" id="cAct2"><div class="act">ACTE 2</div><div class="sub">Els primers símptomes</div></div>`;
-ovl += `<div class="card" id="cAct3"><div class="act">ACTE 3</div><div class="sub">Dia 15-16 · Consulta mèdica</div></div>`;
 ovl += `<div id="title"><div class="t1">QUÈ ESTÀ PASSANT</div><div class="t2">DINS DEL COS D'EN PAU?</div></div>`;
-J(`tl.fromTo("#tAct1",{opacity:0,x:-30},{opacity:1,x:0,duration:.5,immediateRender:false},0.3); tl.to("#tAct1",{opacity:0,duration:.4},5.6);`);
 
 const RUNTIME = `
 const tl = gsap.timeline({ paused: true });
@@ -552,7 +558,7 @@ const html = `<!doctype html>
 <div id="root" data-composition-id="main" data-start="0" data-duration="${DUR}" data-width="1920" data-height="1080" data-fps="30">
 ${HTML.join("\n")}
 <div id="ovl">${ovl}</div>
-<audio id="veu" class="clip" src="assets/voz.wav" data-start="0" data-duration="${DUR}" data-track-index="2" data-volume="1"></audio>
+<audio id="veu" class="clip" src="assets/mix.wav" data-start="0" data-duration="${DUR}" data-track-index="2" data-volume="1"></audio>
 </div>
 <script>
 ${TAILS}
