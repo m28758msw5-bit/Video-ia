@@ -1,4 +1,4 @@
-// Genera index.html del vídeo 10 (la batalla de les cèl·lules). node scripts/build.mjs
+// Genera index.html del vídeo 10 (discussió entre cèl·lules). node scripts/build.mjs
 import fs from "fs";
 import { chr, INK, yAb } from "./cells.mjs";
 import * as A from "./art.mjs";
@@ -15,34 +15,26 @@ const mv = (id, x, y, s, inner, op = 1) => `<g transform="translate(${x} ${y})">
 const mini = (id, kind, x, y, s, op = 1) => mv(id, x, y, s, chr(id, kind), op);
 const R = (seed) => A.rnd(seed);
 
-// ---------- personatges principals ----------
+// ---------- personatges principals (drets en fila, discutint) ----------
 const MAIN = ["neu", "mac", "den", "nk", "b", "cd4", "cd8"];
-const BS = { neu: 0.36, mac: 0.3, den: 0.3, nk: 0.36, b: 0.36, cd4: 0.36, cd8: 0.36 };
-const CS = { neu: 1, mac: 0.85, den: 0.85, nk: 1, b: 1, cd4: 1, cd8: 1 };
-const BX = (k) => 160 + MAIN.indexOf(k) * 266.67, BY = 978;
-const CX = 520, CY = 590;
+const BS = { neu: 0.62, mac: 0.5, den: 0.5, nk: 0.62, b: 0.62, cd4: 0.62, cd8: 0.62 };
+const BX = (k) => 150 + MAIN.indexOf(k) * 270, BY = 800;
 const hand4 = `<g transform="rotate(-12)"><rect x="-6" y="-58" width="62" height="80" rx="8" fill="#FEF3C7" stroke="${INK}" stroke-width="5"/><rect x="12" y="-66" width="26" height="14" rx="4" fill="#94A3B8" stroke="${INK}" stroke-width="4"/><path d="M6 -36 h38 M6 -20 h38 M6 -4 h26" stroke="#94A3B8" stroke-width="5" stroke-linecap="round"/></g>`;
 
-// ---------- escenari ----------
+// ---------- escenari: dins del teixit ----------
 let st = A.DEFS + A9.DEFS9 + `<defs>
-<linearGradient id="gStage" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1E1B4B"/><stop offset=".7" stop-color="#3B2A6E"/><stop offset="1" stop-color="#4C1D95"/></linearGradient>
-<linearGradient id="gBeam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FEF9C3" stop-opacity=".55"/><stop offset="1" stop-color="#FEF9C3" stop-opacity="0"/></linearGradient>
-<radialGradient id="gPod" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FDE68A" stop-opacity=".55"/><stop offset="1" stop-color="#FDE68A" stop-opacity="0"/></radialGradient>
+<linearGradient id="gBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6B2150"/><stop offset=".65" stop-color="#4A1942"/><stop offset="1" stop-color="#3A1235"/></linearGradient>
 <clipPath id="clipP"><rect x="1000" y="320" width="860" height="520" rx="30"/></clipPath>
 <linearGradient id="gTis" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FCE7F3"/><stop offset="1" stop-color="#FBCFE8"/></linearGradient>
 </defs>`;
-st += `<rect width="1920" height="1080" fill="url(#gStage)"/>`;
-{ const r = R(21); for (let i = 0; i < 26; i++) st += `<circle cx="${(r() * 1920).toFixed(0)}" cy="${(r() * 820).toFixed(0)}" r="${(10 + r() * 38).toFixed(0)}" fill="#A78BFA" opacity="${(0.05 + r() * 0.08).toFixed(2)}"/>`; }
-st += `<g id="beams" opacity="0"><path d="M380 -20 L680 -20 L860 800 L180 800Z" fill="url(#gBeam)" opacity=".45"/><path d="M60 -20 L160 -20 L420 760 L240 760Z" fill="url(#gBeam)" opacity=".25"/><path d="M1760 -20 L1860 -20 L1640 760 L1460 760Z" fill="url(#gBeam)" opacity=".25"/></g>`;
-st += `<g id="podium"><ellipse cx="${CX}" cy="${CY + 160}" rx="330" ry="56" fill="url(#gPod)"/><ellipse cx="${CX}" cy="${CY + 160}" rx="260" ry="40" fill="none" stroke="#FDE68A" stroke-width="5" opacity=".5"/></g>`;
-st += `<rect id="benchBar" x="30" y="1000" width="1860" height="100" rx="30" fill="#2E1065" stroke="#7C3AED" stroke-width="5"/>`;
-// trofeu (intro)
-const trophy = `<path d="M-90 -120 H90 V-40 Q90 40 0 60 Q-90 40 -90 -40Z" fill="#FACC15" stroke="${INK}" stroke-width="8"/><path d="M-90 -100 Q-150 -100 -140 -50 Q-130 -10 -80 0 M90 -100 Q150 -100 140 -50 Q130 -10 80 0" stroke="${INK}" stroke-width="14" fill="none"/><path d="M-90 -100 Q-150 -100 -140 -50 Q-130 -10 -80 0 M90 -100 Q150 -100 140 -50 Q130 -10 80 0" stroke="#FACC15" stroke-width="6" fill="none"/><rect x="-18" y="58" width="36" height="50" fill="#EAB308" stroke="${INK}" stroke-width="7"/><rect x="-70" y="104" width="140" height="34" rx="8" fill="#A16207" stroke="${INK}" stroke-width="7"/><text x="0" y="-18" text-anchor="middle" font-family="Archivo Black,Inter" font-size="110" fill="#fff" stroke="${INK}" stroke-width="5">?</text><ellipse cx="-50" cy="-80" rx="14" ry="26" fill="#fff" opacity=".5"/>`;
-st += `<g transform="translate(960 430)"><g id="trophy" transform="scale(0.001)">${trophy}</g></g>`;
+st += `<rect width="1920" height="1080" fill="url(#gBg)"/>`;
+{ const r = R(21); for (let i = 0; i < 22; i++) { const y = r() * 1080; st += `<path d="M${(r() * 2100 - 100).toFixed(0)} ${y.toFixed(0)} q160 ${(r() * 80 - 40).toFixed(0)} 340 ${(r() * 40 - 20).toFixed(0)}" stroke="#9D3B76" stroke-width="${(6 + r() * 8).toFixed(0)}" stroke-linecap="round" fill="none" opacity=".45"/>`; }
+  for (let i = 0; i < 9; i++) st += `<g opacity=".18" filter="url(#fBlur)">${at((r() * 1920).toFixed(0), (r() * 600).toFixed(0), A.rbc(30 + r() * 30))}</g>`; }
+st += `<ellipse cx="960" cy="905" rx="1000" ry="70" fill="#000" opacity=".18"/>`;
 
 // ---------- pantalla (panell d'accions) ----------
 const P = {}; // contingut dels panells
-const panelFrame = `<g id="panel" opacity="0"><rect x="992" y="312" width="876" height="536" rx="36" fill="#0F172A" opacity=".5"/><rect x="1000" y="320" width="860" height="520" rx="30" fill="url(#gTis)" stroke="#FDE68A" stroke-width="7"/></g>`;
+const panelBg = `<rect x="1000" y="320" width="860" height="520" rx="30" fill="url(#gTis)"/>`;
 
 // P1 · neutròfils: sang → inflamació → fagocitosi
 {
@@ -160,13 +152,26 @@ function shoot(key, x0, y0, x1, y1, t, n = 6, col = "#DC2626") {
   J(`tl.to(["#mv-p8i","#p8flag"],{scale:1.15,opacity:0,duration:.3},104.3);tl.to("#p8link",{opacity:0,duration:.2},104.3);`);
 }
 const panelContent = Object.entries(P).map(([k, v]) => `<g id="${k}" opacity="0" clip-path="url(#clipP)">${v}</g>`).join("");
+// núvol: contorn ondulat + interior (el contingut del panell es redueix a 0,8 i es col·loca a dalt al centre)
+let cloudSvg = `<g id="cloud" opacity="0">`;
+{ const x0 = 616, x1 = 1304, y0 = 40, y1 = 456, pts = [];
+  for (let x = x0; x <= x1 + 1; x += (x1 - x0) / 10) { pts.push([x, y0]); pts.push([x, y1]); }
+  for (let y = y0 + (y1 - y0) / 6; y < y1 - 1; y += (y1 - y0) / 6) { pts.push([x0, y]); pts.push([x1, y]); }
+  cloudSvg += pts.map(([x, y]) => `<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="46" fill="#fff" stroke="${INK}" stroke-width="6"/>`).join("");
+  cloudSvg += `<rect x="${x0}" y="${y0}" width="${x1 - x0}" height="${y1 - y0}" fill="#fff"/><g transform="translate(-184 -216) scale(.8)">${panelBg}</g></g>`; }
+// boletes que van del núvol a qui parla
+let trails = "";
+MAIN.forEach((k) => { const bx = BX(k), ax = Math.min(Math.max(bx, 700), 1220), ay = 512, by = 672;
+  trails += `<g id="tr-${k}" opacity="0">` + [[0.12, 26], [0.5, 19], [0.86, 13]].map(([u, r]) => `<circle cx="${(ax + (bx - ax) * u).toFixed(0)}" cy="${(ay + (by - ay) * u).toFixed(0)}" r="${r}" fill="#fff" stroke="${INK}" stroke-width="5"/>`).join("") + `</g>`; });
+const thought = cloudSvg + trails + `<g transform="translate(-184 -216) scale(.8)">${panelContent}</g>`;
 
-// ---------- coordinació CD4 (línies cap al banc) ----------
+// ---------- coordinació CD4 (arcs cap als altres) ----------
 let links = `<g id="links" opacity="0">`;
 MAIN.filter((k) => k !== "cd4").forEach((k, i) => {
-  const x = BX(k), y = BY - 30, L = Math.hypot(x - CX, y - CY);
-  links += `<path id="ln${i}" d="M${CX} ${CY} L${x.toFixed(0)} ${y}" stroke="#FDE047" stroke-width="7" stroke-linecap="round" stroke-dasharray="${L.toFixed(0)}" stroke-dashoffset="${L.toFixed(0)}" opacity=".9"/>`;
-  links += `<g transform="translate(${x.toFixed(0)} ${BY})"><circle id="lg${i}" r="80" fill="url(#gGlow)" opacity="0"/></g>`;
+  const x0 = BX("cd4"), y0 = BY - 70, x = BX(k), y = BY - 70, mx = (x0 + x) / 2, my = 560 - Math.abs(x - x0) * 0.12;
+  const L = Math.abs(x - x0) * 1.25 + 60;
+  links += `<path id="ln${i}" d="M${x0} ${y0} Q${mx} ${my.toFixed(0)} ${x} ${y}" stroke="#FDE047" stroke-width="7" stroke-linecap="round" fill="none" stroke-dasharray="${L.toFixed(0)}" stroke-dashoffset="${L.toFixed(0)}" opacity=".9"/>`;
+  links += `<g transform="translate(${x} ${BY})"><circle id="lg${i}" r="110" fill="url(#gGlow)" opacity="0"/></g>`;
 });
 links += `</g>`;
 
@@ -184,7 +189,11 @@ const shieldEnd = `<g transform="translate(960 620)"><g id="shEnd" transform="sc
 let chars = "";
 MAIN.forEach((k) => (chars += chr(k, k, k === "cd4" ? { hand: hand4 } : {})));
 
-st += links + net + shieldEnd + panelFrame + panelContent + chars;
+const RAD = { neu: 130, mac: 175, den: 105, nk: 120, b: 112, cd4: 112, cd8: 112 };
+let angry = "";
+MAIN.forEach((k) => { const x = BX(k) + RAD[k] * BS[k] * 0.75, y = BY - RAD[k] * BS[k] - 34;
+  angry += `<g transform="translate(${x.toFixed(0)} ${y.toFixed(0)})"><g id="ang-${k}" transform="scale(0.001)"><path d="M-16 -5 Q-6 -6 -5 -16 M5 -16 Q6 -6 16 -5 M16 5 Q6 6 5 16 M-5 16 Q-6 6 -16 5" stroke="#fff" stroke-width="13" stroke-linecap="round" fill="none"/><path d="M-16 -5 Q-6 -6 -5 -16 M5 -16 Q6 -6 16 -5 M16 5 Q6 6 5 16 M-5 16 Q-6 6 -16 5" stroke="#EF4444" stroke-width="7" stroke-linecap="round" fill="none"/></g></g>`; });
+st += links + net + shieldEnd + chars + angry + thought;
 
 // ---------- escena del monòcit (sang → teixit) ----------
 let sm = `<rect width="1920" height="1080" fill="url(#gTis)"/>`;
@@ -201,105 +210,95 @@ J(`tl.to("#mv-mono1",{opacity:0,scale:.6,duration:.4},38.2);tl.fromTo("#mv-mac2"
 const HTML = [scene("scS", st), scene("scM", sm)];
 
 // ---------- overlay HTML ----------
-const NAMES = { neu: ["NEUTRÒFIL", "#7C3AED"], mac: ["MACRÒFAG", "#DB2777"], den: ["CÈL·LULA DENDRÍTICA", "#EA580C"], nk: ["CÈL·LULA NK", "#0D9488"], b: ["LIMFÒCIT B", "#2563EB"], cd4: ["LIMFÒCIT T CD4", "#16A34A"], cd8: ["LIMFÒCIT T CD8", "#DC2626"] };
-let ovl = Object.entries(NAMES).map(([k, [n, c]]) => `<div class="nm" id="nm-${k}" style="background:${c}">${n}</div>`).join("");
-const PH = [
-  ["phNeu", "neutro_smear.jpg", "Neutròfil · microscopi òptic"],
-  ["phNeu2", "neutro_bact.png", "Neutròfils amb bacteris a dins", "contain"],
-  ["phMac", "macro_sem.jpg", "Macròfag · microscopi electrònic"],
-  ["phMono", "mono_illu_c.jpg", "Monòcit · il·lustració"],
-  ["phDen", "dendri2.jpg", "Cèl·lula dendrítica · microscopi"],
-  ["phDen2", "dendri_sem.jpg", "Cèl·lula dendrítica · microscopi electrònic"],
-  ["phNk", "nk_sem.jpg", "Cèl·lula NK · microscopi electrònic"],
-  ["phB", "b_illu_c.jpg", "Limfòcit B · il·lustració"],
-  ["phPla", "plasma_smear.jpg", "Plasmòcits · microscopi òptic"],
-  ["phT", "tcell_sem.jpg", "Limfòcit T · microscopi electrònic"],
-  ["phT8", "killerT.jpg", "Limfòcits T CD8 atacant una cèl·lula"],
-];
-ovl += PH.map(([id, f, c, fit]) => `<div class="ph" id="${id}"><img src="assets/img/${f}" style="object-fit:${fit || "cover"}"/><div class="cap">${c}</div></div>`).join("");
+const NAMES = { neu: ["Neutròfil", "#7C3AED"], mac: ["Macròfag", "#DB2777"], den: ["Cèl·lula dendrítica", "#EA580C"], nk: ["Cèl·lula NK", "#0D9488"], b: ["Limfòcit B", "#2563EB"], cd4: ["Limfòcit T CD4", "#16A34A"], cd8: ["Limfòcit T CD8", "#DC2626"] };
+let ovl = Object.entries(NAMES).map(([k, [n, c]]) => `<div class="nm" id="nm-${k}" style="background:${c};left:${Math.min(Math.max(BX(k), 290), 1630)}px">${n}</div>`).join("");
 const LAB = { lInf: "Inflamació", lFag: "Fagocitosi", lFag2: "Fagocitosi", lRes: "Restes cel·lulars", lCit: "Citocines", lAnt: "Presenta antígens", lAg: "Antigen", lGan: "Gangli limfàtic", lLT: "Limfòcit T", lRE: "Resposta específica", lCI: "Cèl·lula infectada", lCT: "Cèl·lula tumoral", lAg2: "Antigen", lPla: "Plasmòcit", lAc: "Anticossos", lMem: "Cèl·lules de memòria", lRec: "Reconeix", lDes: "Destrueix" };
 ovl += Object.entries(LAB).map(([id, t]) => `<div class="plab" id="${id}">${t}</div>`).join("");
 ovl += `<div class="chip" id="kSang" style="left:150px;top:40px">Sang</div><div class="chip" id="kTeix" style="left:150px;top:600px">Teixit</div>`;
 ovl += `<div class="chip" id="kMono" style="left:640px;top:150px">Monòcit</div><div class="chip" id="kMac" style="left:1330px;top:860px">Macròfag</div>`;
 ovl += `<div class="chip big" id="kXar" style="left:960px;top:40px">Xarxa de defensa</div>`;
 ovl += `<div class="chip big" id="kRap" style="left:470px;top:170px">Ràpides</div><div class="chip big" id="kEsp" style="left:1460px;top:170px">Específiques</div>`;
-ovl += `<div id="title">QUI FA MILLOR FEINA?</div>`;
 
 // ---------- línia de temps ----------
 J(`gsap.set("#scS",{opacity:1});`);
 MAIN.forEach((k) => J(`gsap.set("#w-${k}",{x:${BX(k).toFixed(0)},y:${BY},scale:0.001});`));
-// intro
-J(`tl.to("#beams",{opacity:1,duration:1.4},0.2);`);
-MAIN.forEach((k, i) => J(`tl.to("#w-${k}",{scale:${BS[k]},duration:.5,ease:"back.out(2.2)"},${0.7 + i * 0.32});`));
-J(`pop("trophy",2.0,1);tl.to("#trophy",{rotation:6,svgOrigin:"0 0",duration:.6,yoyo:true,repeat:5,ease:"sine.inOut"},2.6);tl.to("#trophy",{scale:.001,svgOrigin:"0 0",duration:.35},6.4);`);
-J(`tl.fromTo("#title",{opacity:0,scale:.6},{opacity:1,scale:1,duration:.5,ease:"back.out(2)",immediateRender:false},2.4);tl.to("#title",{opacity:0,duration:.3},6.3);`);
-
+// intro: van arribant i es miren entre elles
+MAIN.forEach((k, i) => J(`tl.to("#w-${k}",{scale:${BS[k]},duration:.5,ease:"back.out(2.2)"},${0.6 + i * 0.32});`));
+MAIN.forEach((k, i) => { J(`tl.to(".${k}-iris",{x:${i % 2 ? 8 : -8},duration:.3},${3.2 + (i % 3) * 0.3});tl.to(".${k}-iris",{x:${i % 2 ? -7 : 7},duration:.3},${4.8 + (i % 2) * 0.3});tl.to(".${k}-iris",{x:0,duration:.3},6.0);`); });
 // parpelleig per a tothom
 MAIN.forEach((k, i) => { const r = R(40 + i); for (let t = 1.5 + r() * 2; t < DUR - 0.3; t += 2.6 + r() * 2.6) J(`blink("${k}",${t.toFixed(2)});`); });
 ["mono1", "mac2"].forEach((k) => J(`blink("${k}",36.0);blink("${k}",39.5);`));
 
-// torns
+// torns: qui parla fa un pas endavant; les altres el miren
 function turn(k, tIn, tOut, talkSegs) {
-  J(`tl.to("#w-${k}",{x:${CX},y:${CY},scale:${CS[k]},duration:.55,ease:"power3.out"},${tIn});hop("${k}",${tIn + 0.5});`);
-  if (tOut) J(`tl.to("#w-${k}",{x:${BX(k).toFixed(0)},y:${BY},scale:${BS[k]},duration:.5,ease:"power2.inOut"},${tOut});`);
+  J(`tl.to("#w-${k}",{y:${BY - 28},scale:${(BS[k] * 1.2).toFixed(3)},duration:.45,ease:"back.out(1.8)"},${tIn});hop("${k}",${tIn + 0.4});`);
+  if (tOut) J(`tl.to("#w-${k}",{y:${BY},scale:${BS[k]},duration:.45,ease:"power2.inOut"},${tOut});`);
   talkSegs.forEach(([a, b]) => J(`talk("${k}",${a},${b});`));
-  // els altres miren cap al centre
-  MAIN.filter((o) => o !== k).forEach((o) => { const dx = Math.max(-8, Math.min(8, (CX - BX(o)) / 60)); J(`tl.to(".${o}-iris",{x:${dx.toFixed(1)},y:-5,duration:.3},${tIn + 0.3});`); });
-  J(`tl.to(".${k}-iris",{x:6,y:0,duration:.3},${tIn + 0.3});`);
+  MAIN.filter((o) => o !== k).forEach((o) => { const dx = Math.max(-8, Math.min(8, (BX(k) - BX(o)) / 30)); J(`tl.to(".${o}-iris",{x:${dx.toFixed(1)},y:-2,duration:.25},${tIn + 0.15});`); });
+  J(`tl.to(".${k}-iris",{x:${BX(k) < 960 ? 6 : -6},y:-5,duration:.3},${tIn + 0.3});`);
 }
-function name(k, a, b) { J(`tl.fromTo("#nm-${k}",{opacity:0,x:-90},{opacity:1,x:0,duration:.45,ease:"back.out(1.8)",immediateRender:false},${a});tl.to("#nm-${k}",{opacity:0,duration:.3},${b});`); }
-function photo(id, a, small, out) { J(`tl.fromTo("#${id}",{opacity:0,scale:.75,x:0,y:0},{opacity:1,scale:1,duration:.5,ease:"back.out(1.6)",immediateRender:false},${a});`); if (small) J(`tl.to("#${id}",{x:516,y:-112,scale:.4,duration:.6,ease:"power2.inOut"},${small});tl.to("#${id} .cap",{opacity:0,duration:.2},${small});`); J(`tl.to("#${id}",{opacity:0,duration:.3},${out});`); }
-function photoS(id, a, out) { J(`tl.fromTo("#${id}",{opacity:0,x:516,y:-112,scale:.3},{opacity:1,scale:.4,duration:.45,ease:"back.out(2)",immediateRender:false},${a});tl.set("#${id} .cap",{opacity:0},${a});tl.to("#${id}",{opacity:0,duration:.3},${out});`); }
-function panel(p, a, b) { J(`tl.to("#panel",{opacity:1,duration:.35},${a});tl.to("#${p}",{opacity:1,duration:.35},${a});tl.to("#${p}",{opacity:0,duration:.3},${b});tl.to("#panel",{opacity:0,duration:.3},${b});`); }
+function name(k, a, b) { J(`tl.fromTo("#nm-${k}",{opacity:0,y:30},{opacity:1,y:0,duration:.4,ease:"back.out(2)",immediateRender:false},${a});tl.to("#nm-${k}",{opacity:0,duration:.3},${b});`); }
+function cloud(p, k, a, b) { J(`tl.to("#cloud",{opacity:1,duration:.35},${a});tl.to("#tr-${k}",{opacity:1,duration:.3},${a});tl.to("#${p}",{opacity:1,duration:.35},${a + 0.1});tl.to(["#${p}","#cloud","#tr-${k}"],{opacity:0,duration:.3},${b});`); }
 function lab(id, a, b) { J(`chip("${id}",${a},${b});`); }
+// enfadat: celles avall i braços creuats
+function annoy(k, a, b) { J(`tl.to("#${k}-browL",{rotation:20,duration:.25},${a});tl.to("#${k}-browR",{rotation:-20,duration:.25},${a});rot("#${k}-armL",${a},.35,-72);rot("#${k}-armR",${a},.35,72);`);
+  J(`tl.to(["#${k}-browL","#${k}-browR"],{rotation:0,duration:.3},${b});rot("#${k}-armL",${b},.35,0);rot("#${k}-armR",${b},.35,0);`);
+  J(`tl.to("#ang-${k}",{scale:1.25,duration:.3,ease:"back.out(3)"},${a + 0.1});tl.to("#ang-${k}",{scale:.9,duration:.25,yoyo:true,repeat:3,ease:"sine.inOut"},${a + 0.4});tl.to("#ang-${k}",{scale:.001,duration:.2},${Math.min(b, a + 2.6)});`); }
+function lean(k, t, dx, d = 1.4) { J(`tl.to("#${k}-body",{x:${dx},rotation:${dx > 0 ? 6 : -6},duration:.3,ease:"power2.out"},${t});tl.to("#${k}-body",{x:0,rotation:0,duration:.35},${t + d});`); }
 
 // 1 · Neutròfil
-turn("neu", 6.5, null, [[7.18, 13.4], [13.5, 20.2]]);
-J(`rot("#neu-armR",7.4,.35,-75);rot("#neu-armR",9.0,.4,0);rot("#neu-armL",13.6,.4,95);rot("#neu-armR",13.6,.4,-95);rot("#neu-armL",15.0,.4,0);rot("#neu-armR",15.0,.4,0);`);
-name("neu", 7.0, 20.3); photo("phNeu", 7.4, 11.0, 15.2); photoS("phNeu2", 15.0, 20.3); panel("p1", 11.0, 20.3);
+turn("neu", 6.8, 20.3, [[7.18, 13.4], [13.5, 20.2]]);
+J(`rot("#neu-armR",7.3,.35,-75);rot("#neu-armR",9.0,.4,0);rot("#neu-armL",13.6,.4,95);rot("#neu-armR",13.6,.4,-95);rot("#neu-armL",15.0,.4,0);rot("#neu-armR",15.0,.4,0);`);
+name("neu", 7.0, 20.3); cloud("p1", "neu", 8.8, 20.3);
 lab("lInf", 12.2, 13.6); lab("lFag", 13.7, 20.2);
-// 2 · Macròfag (aparta el neutròfil)
-J(`tl.to("#w-neu",{x:180,y:640,scale:.55,duration:.5,ease:"power2.out"},20.35);tl.to("#w-neu",{x:${BX("neu").toFixed(0)},y:${BY},scale:${BS.neu},duration:.5},24.2);`);
+// 2 · Macròfag li respon al neutròfil
 turn("mac", 20.4, 34.5, [[21.06, 24.0], [24.8, 32.6], [32.74, 34.4]]);
-J(`rot("#mac-armL",21.3,.4,55);rot("#mac-armL",23.9,.4,0);tl.to(["#neu-browL"],{rotation:18,svgOrigin:"0 0",duration:.25},22.5);tl.to(["#neu-browR"],{rotation:-18,svgOrigin:"0 0",duration:.25},22.5);`);
-J(`rot("#mac-armR",30.5,.4,-80);rot("#mac-armR",32.5,.3,0);rot("#mac-armL",32.8,.35,70);rot("#mac-armL",34.2,.3,0);tl.to(".neu-iris",{x:6,y:-8,duration:.3},33.1);`);
-J(`tl.to(["#neu-browL","#neu-browR"],{rotation:0,svgOrigin:"0 0",duration:.3},40);`);
-name("mac", 20.9, 34.45); photo("phMac", 21.2, 25.0, 34.45); panel("p2", 25.0, 34.45);
+J(`tl.to(".mac-iris",{x:-8,y:0,duration:.25},20.7);rot("#mac-armL",21.2,.35,60);rot("#mac-armL",23.9,.4,0);tl.to(".neu-iris",{x:8,y:0,duration:.25},20.6);`);
+lean("mac", 21.1, -30, 2.6); annoy("neu", 21.8, 27.0);
+J(`tl.to(".mac-iris",{x:6,y:-5,duration:.3},24.6);`);
+lean("mac", 32.75, -36, 1.5); J(`tl.to(".mac-iris",{x:-8,y:0,duration:.2},32.7);rot("#mac-armL",32.8,.3,60);rot("#mac-armL",34.2,.3,0);`);
+annoy("neu", 32.9, 40.6); lean("neu", 33.3, 14, 0.8);
+name("mac", 20.9, 34.45); cloud("p2", "mac", 24.8, 34.45);
 lab("lFag2", 25.3, 27.4); lab("lRes", 27.6, 29.3); lab("lCit", 29.4, 30.5); lab("lAnt", 30.6, 34.4);
 // 3 · Narradora: monòcit → macròfag
 J(`tl.to("#scM",{opacity:1,duration:.4},34.45);tl.to("#scM",{opacity:0,duration:.4},40.1);`);
-lab("kSang", 34.8, 40.0); lab("kTeix", 34.8, 40.0); lab("kMono", 35.0, 38.2); lab("kMac", 38.6, 40.0); photoS("phMono", 35.2, 40.0);
-// 4 · Cèl·lula dendrítica
-turn("den", 40.4, 57.9, [[41.5, 44.76], [45.26, 52.7], [52.8, 57.7]]);
+lab("kSang", 34.8, 40.0); lab("kTeix", 34.8, 40.0); lab("kMono", 35.0, 38.2); lab("kMac", 38.6, 40.0);
+// 4 · Cèl·lula dendrítica s'hi fica
+turn("den", 41.2, 57.95, [[41.5, 44.76], [45.26, 52.7], [52.8, 57.7]]);
 J(`rot("#den-armR",42.7,.35,-80);rot("#den-armR",44.2,.35,0);rot("#den-armL",52.9,.4,95);rot("#den-armR",52.9,.4,-95);rot("#den-armL",55.0,.4,0);rot("#den-armR",55.0,.4,0);`);
-name("den", 41.2, 57.85); photo("phDen", 41.6, 45.2, 51.0); photoS("phDen2", 50.8, 57.85); panel("p4", 45.2, 57.85);
+annoy("mac", 42.8, 46.5); J(`tl.to([".mac-iris",".neu-iris"],{y:-11,duration:.3},43.0);tl.to([".mac-iris",".neu-iris"],{y:-2,duration:.3},44.6);`);
+lean("den", 52.85, 20, 1.4);
+name("den", 41.3, 57.85); cloud("p4", "den", 45.2, 57.85);
 lab("lAg", 45.5, 48.4); lab("lGan", 48.7, 50.7); lab("lLT", 50.9, 54.7); lab("lRE", 54.9, 57.8);
-// 5 · NK
-J(`tl.to("#w-nk",{rotation:360,duration:.55,ease:"power2.out"},58.0);`);
-turn("nk", 58.0, 70.75, [[58.73, 62.68], [63.44, 63.8], [64.38, 70.6]]);
-J(`rot("#nk-armL",59.2,.4,40);rot("#nk-armL",62.4,.3,0);hop("nk",63.4);rot("#nk-armR",63.4,.25,-110);rot("#nk-armR",65.0,.4,0);`);
-J(`cam("scS-cam",63.35,.35,${CX},${CY},1.12,"power3.out");cam("scS-cam",64.6,.6,960,540,1);`);
-name("nk", 58.7, 70.7); photo("phNk", 59.0, 63.6, 70.7); panel("p5", 63.6, 70.7);
+// 5 · NK interromp
+turn("nk", 58.3, 70.75, [[58.73, 62.68], [63.44, 63.8], [64.38, 70.6]]);
+J(`rot("#nk-armL",58.8,.3,95);rot("#nk-armR",58.8,.3,-95);rot("#nk-armL",60.4,.35,0);rot("#nk-armR",60.4,.35,0);tl.to(".nk-iris",{x:-8,y:0,duration:.25},58.6);`);
+annoy("den", 59.0, 63.0);
+J(`hop("nk",63.4);rot("#nk-armR",63.4,.25,-110);rot("#nk-armR",65.0,.4,0);`);
+MAIN.filter((o) => o !== "nk").forEach((o) => J(`hop("${o}",63.55);`));
+name("nk", 58.7, 70.7); cloud("p5", "nk", 63.9, 70.7);
 lab("lCI", 64.2, 67.3); lab("lCT", 67.5, 70.6);
 // 6 · Limfòcit B
-turn("b", 70.8, 84.85, [[71.42, 79.95], [80.06, 84.7]]);
-J(`rot("#b-armR",71.6,.35,-70);rot("#b-armR",73.2,.35,0);rot("#b-armL",76.3,.4,90);rot("#b-armR",76.3,.4,-90);rot("#b-armL",78.0,.4,0);rot("#b-armR",78.0,.4,0);`);
-name("b", 71.3, 84.8); photo("phB", 71.6, 73.6, 76.6); photoS("phPla", 76.4, 84.8); panel("p6", 73.6, 84.8);
+turn("b", 71.0, 84.85, [[71.42, 79.95], [80.06, 84.7]]);
+J(`rot("#b-armR",71.6,.35,-70);rot("#b-armR",73.2,.35,0);rot("#b-armL",76.3,.4,90);rot("#b-armR",76.3,.4,-90);rot("#b-armL",78.0,.4,0);rot("#b-armR",78.0,.4,0);tl.to(".b-iris",{x:-8,y:0,duration:.25},71.2);`);
+annoy("nk", 71.6, 74.6);
+name("b", 71.3, 84.8); cloud("p6", "b", 73.5, 84.8);
 lab("lAg2", 73.8, 76.0); lab("lPla", 76.3, 77.9); lab("lAc", 78.0, 80.5); lab("lMem", 80.8, 84.7);
 // 7 · Limfòcit T CD4 (coordina)
-turn("cd4", 84.9, 98.45, [[85.46, 88.3], [88.61, 89.35], [89.44, 94.14], [94.46, 98.4]]);
-J(`hop("cd4",88.6);rot("#cd4-armL",88.65,.3,75);rot("#cd4-armL",89.6,.3,0);rot("#cd4-armL",94.6,.4,95);rot("#cd4-armL",96.4,.4,0);`);
-name("cd4", 85.3, 98.4); photo("phT", 85.6, 89.3, 98.4);
+turn("cd4", 85.1, 98.45, [[85.46, 88.3], [88.61, 89.35], [89.44, 94.14], [94.46, 98.4]]);
+J(`rot("#cd4-armL",85.6,.35,90);rot("#cd4-armL",87.9,.35,0);hop("cd4",88.6);rot("#cd4-armL",94.6,.4,95);rot("#cd4-armL",96.4,.4,0);`);
+annoy("b", 85.6, 88.6);
+name("cd4", 85.3, 98.4);
 MAIN.filter((k) => k !== "cd4").forEach((k, i) => { const t = 89.6 + i * 0.4; J(`tl.to("#ln${i}",{strokeDashoffset:0,duration:.5,ease:"power2.out"},${t});tl.to("#lg${i}",{opacity:1,duration:.3},${t + 0.45});hop("${k}",${t + 0.45});`); });
 J(`tl.set("#links",{opacity:1},89.5);tl.to("#links",{opacity:0,duration:.5},95.0);`);
-// 8 · Limfòcit T CD8
-turn("cd8", 98.45, 105.2, [[98.56, 105.0]]);
-J(`rot("#cd8-armR",98.9,.35,-60);rot("#cd8-armR",100.2,.35,0);rot("#cd8-armL",102.3,.3,80);rot("#cd8-armL",103.6,.3,0);`);
-name("cd8", 98.5, 105.15); photo("phT8", 98.8, 101.2, 105.15); panel("p8", 101.2, 105.15);
+// 8 · Limfòcit T CD8 li contesta al CD4
+turn("cd8", 98.5, 105.2, [[98.56, 105.0]]);
+J(`tl.to(".cd8-iris",{x:-8,y:0,duration:.2},98.6);rot("#cd8-armL",98.8,.25,50);tl.to("#cd8-armL",{rotation:25,duration:.18,yoyo:true,repeat:3},99.05);rot("#cd8-armL",99.9,.3,0);rot("#cd8-armR",102.2,.3,-90);rot("#cd8-armR",103.6,.3,0);`);
+lean("cd8", 98.6, -26, 1.6); annoy("cd4", 98.8, 102.6);
+name("cd8", 98.5, 105.15); cloud("p8", "cd8", 101.1, 105.15);
 lab("lRec", 102.4, 103.8); lab("lDes", 103.9, 105.1);
-// 9 · Narradora: xarxa
-J(`tl.to("#beams",{opacity:.4,duration:.6},105.3);tl.to(["#benchBar","#podium"],{opacity:0,duration:.6},105.4);`);
-MAIN.forEach((k, i) => { const [x, y] = NET[k]; J(`tl.to("#w-${k}",{x:${x.toFixed(0)},y:${y.toFixed(0)},scale:${(BS[k] * 2).toFixed(2)},duration:.9,ease:"power2.inOut"},${105.6 + i * 0.12});tl.to(".${k}-iris",{x:${(((960 - x) / 560) * 7).toFixed(1)},y:${(((545 - y) / 300) * 6).toFixed(1)},duration:.4},${106.6});`); });
+// 9 · Narradora: fan les paus i formen una xarxa
+MAIN.forEach((k, i) => { const [x, y] = NET[k]; J(`tl.to("#w-${k}",{x:${x.toFixed(0)},y:${y.toFixed(0)},scale:${(BS[k] * 1.15).toFixed(3)},duration:.9,ease:"power2.inOut"},${105.6 + i * 0.12});tl.to(".${k}-iris",{x:${(((960 - x) / 600) * 7).toFixed(1)},y:${(((570 - y) / 330) * 6).toFixed(1)},duration:.4},${106.6});`); });
 J(`tl.to("#net",{opacity:1,duration:.1},110.1);`);
 J(`$$("#net .nl").forEach((e,i)=>tl.to(e,{strokeDashoffset:0,duration:.6,ease:"power2.out"},110.2+i*.18));`);
 lab("kXar", 110.4, 115.6);
@@ -337,14 +336,10 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:#000}
 .sc{position:absolute;inset:0;opacity:0;overflow:hidden}
 .cam{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
 #ovl{position:absolute;inset:0;pointer-events:none}
-.nm{position:absolute;left:56px;top:48px;opacity:0;font:400 70px "Archivo Black",Inter,sans-serif;color:#fff;padding:14px 40px 18px;border-radius:26px;border:7px solid #fff;box-shadow:0 12px 0 rgba(0,0,0,.35);white-space:nowrap;letter-spacing:.01em}
-.ph{position:absolute;left:1010px;top:150px;width:840px;height:600px;opacity:0;transform-origin:0 0;background:#fff;border-radius:26px;padding:12px;box-shadow:0 18px 40px rgba(0,0,0,.45)}
-.ph img{display:block;width:100%;height:516px;border-radius:16px;background:#000}
-.ph .cap{height:60px;display:flex;align-items:center;justify-content:center;font:800 34px Nunito,Inter,sans-serif;color:#1E293B}
-.plab{position:absolute;left:1430px;top:338px;transform:translateX(-50%);opacity:0;font:400 44px "Archivo Black",Inter,sans-serif;color:#1E293B;background:#FDE047;padding:6px 30px;border-radius:999px;border:5px solid #1E293B;white-space:nowrap}
+.nm{position:absolute;top:928px;transform:translateX(-50%);opacity:0;font:400 54px "Archivo Black",Inter,sans-serif;color:#fff;padding:8px 34px 12px;border-radius:22px;border:6px solid #fff;box-shadow:0 10px 0 rgba(0,0,0,.35);white-space:nowrap}
+.plab{position:absolute;left:960px;top:46px;transform:translateX(-50%);opacity:0;font:400 40px "Archivo Black",Inter,sans-serif;color:#1E293B;background:#FDE047;padding:4px 28px;border-radius:999px;border:5px solid #1E293B;white-space:nowrap}
 .chip{position:absolute;transform:translateX(-50%);opacity:0;font:400 52px "Archivo Black",Inter,sans-serif;color:#1E293B;background:#fff;padding:8px 34px;border-radius:999px;border:6px solid #1E293B;box-shadow:0 8px 0 rgba(15,23,42,.25);white-space:nowrap}
 .chip.big{font-size:66px;background:#FDE047;padding:10px 44px}
-#title{position:absolute;left:0;right:0;top:640px;text-align:center;opacity:0;font:400 92px "Archivo Black",Inter,sans-serif;color:#FDE047;text-shadow:0 8px 0 #4C1D95}
 `;
 const html = `<!doctype html>
 <html lang="ca">

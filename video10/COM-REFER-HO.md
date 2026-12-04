@@ -1,9 +1,9 @@
 # Vídeo 10 · La batalla de les cèl·lules: qui fa millor feina?
 
 - Àudio: veu original (audio/referencia.mp4 → assets/voz.wav, −14 LUFS) + efectes de so suaus (assets/sfx, Mixkit) amb `node scripts/mix.mjs` → assets/mix.wav. Sense música. Durada 121,1 s.
-- Guió aprovat: `GUIO.md`. Cada cèl·lula surt al centre quan parla, amb el seu nom a dalt i una imatge real o il·lustració (assets/img, crèdits a `CREDITS.md`).
+- Format de discussió (sense imatges reals): totes les cèl·lules estan en fila dins del teixit; qui parla fa un pas endavant amb el seu nom a sota, les altres la miren i s'enfaden (celles, braços creuats, 💢). El que explica surt en un núvol de pensament.
 - `scripts/cells.mjs`: personatges-cèl·lula 2D (neutròfil, macròfag, monòcit, dendrítica, NK, B, plasmòcit, T CD4, T CD8, cèl·lula infectada).
-- `scripts/build.mjs`: escenari, pantalla d'accions, fotos i línia de temps GSAP → `index.html`.
+- `scripts/build.mjs`: escenari, núvols de pensament i línia de temps GSAP → `index.html`.
 
 ```bash
 node scripts/mix.mjs
