@@ -1,0 +1,2222 @@
+[
+  {
+    "text": "La",
+    "start": 0.03,
+    "end": 0.14,
+    "id": "w0"
+  },
+  {
+    "text": "defensa",
+    "start": 0.35,
+    "end": 0.63,
+    "id": "w1"
+  },
+  {
+    "text": "s'hi",
+    "start": 0.63,
+    "end": 0.9,
+    "id": "w2"
+  },
+  {
+    "text": "vege",
+    "start": 0.99,
+    "end": 1.19,
+    "id": "w3"
+  },
+  {
+    "text": "en",
+    "start": 1.19,
+    "end": 1.33,
+    "id": "w4"
+  },
+  {
+    "text": "dues",
+    "start": 1.33,
+    "end": 1.61,
+    "id": "w5"
+  },
+  {
+    "text": "grans",
+    "start": 1.61,
+    "end": 1.94,
+    "id": "w6"
+  },
+  {
+    "text": "respostes,",
+    "start": 1.95,
+    "end": 2.77,
+    "id": "w7"
+  },
+  {
+    "text": "la",
+    "start": 2.84,
+    "end": 2.89,
+    "id": "w8"
+  },
+  {
+    "text": "immunitat",
+    "start": 2.89,
+    "end": 3.36,
+    "id": "w9"
+  },
+  {
+    "text": "innata,",
+    "start": 3.43,
+    "end": 3.88,
+    "id": "w10"
+  },
+  {
+    "text": "també",
+    "start": 3.88,
+    "end": 4.14,
+    "id": "w11"
+  },
+  {
+    "text": "anomenada",
+    "start": 4.14,
+    "end": 4.61,
+    "id": "w12"
+  },
+  {
+    "text": "natural,",
+    "start": 4.61,
+    "end": 5.12,
+    "id": "w13"
+  },
+  {
+    "text": "i",
+    "start": 5.12,
+    "end": 5.19,
+    "id": "w14"
+  },
+  {
+    "text": "la",
+    "start": 5.19,
+    "end": 5.32,
+    "id": "w15"
+  },
+  {
+    "text": "immunitat",
+    "start": 5.42,
+    "end": 5.98,
+    "id": "w16"
+  },
+  {
+    "text": "específica",
+    "start": 5.98,
+    "end": 6.7,
+    "id": "w17"
+  },
+  {
+    "text": "o",
+    "start": 6.7,
+    "end": 6.72,
+    "id": "w18"
+  },
+  {
+    "text": "adaptativa.",
+    "start": 6.8,
+    "end": 7.76,
+    "id": "w19"
+  },
+  {
+    "text": "La",
+    "start": 7.76,
+    "end": 8.01,
+    "id": "w20"
+  },
+  {
+    "text": "innata",
+    "start": 8.01,
+    "end": 8.26,
+    "id": "w21"
+  },
+  {
+    "text": "és",
+    "start": 8.26,
+    "end": 8.51,
+    "id": "w22"
+  },
+  {
+    "text": "la",
+    "start": 8.51,
+    "end": 8.55,
+    "id": "w23"
+  },
+  {
+    "text": "primera",
+    "start": 8.91,
+    "end": 9.02,
+    "id": "w24"
+  },
+  {
+    "text": "resposta",
+    "start": 9.02,
+    "end": 9.56,
+    "id": "w25"
+  },
+  {
+    "text": "que",
+    "start": 9.56,
+    "end": 9.76,
+    "id": "w26"
+  },
+  {
+    "text": "actua",
+    "start": 9.76,
+    "end": 10.09,
+    "id": "w27"
+  },
+  {
+    "text": "quan",
+    "start": 10.09,
+    "end": 10.36,
+    "id": "w28"
+  },
+  {
+    "text": "una",
+    "start": 10.36,
+    "end": 10.56,
+    "id": "w29"
+  },
+  {
+    "text": "gent",
+    "start": 10.56,
+    "end": 10.76,
+    "id": "w30"
+  },
+  {
+    "text": "aconsegueix",
+    "start": 10.87,
+    "end": 11.56,
+    "id": "w31"
+  },
+  {
+    "text": "superar",
+    "start": 11.56,
+    "end": 12.03,
+    "id": "w32"
+  },
+  {
+    "text": "les",
+    "start": 12.03,
+    "end": 12.23,
+    "id": "w33"
+  },
+  {
+    "text": "barreres",
+    "start": 12.23,
+    "end": 12.76,
+    "id": "w34"
+  },
+  {
+    "text": "de",
+    "start": 12.76,
+    "end": 12.89,
+    "id": "w35"
+  },
+  {
+    "text": "protecció.",
+    "start": 12.89,
+    "end": 13.82,
+    "id": "w36"
+  },
+  {
+    "text": "Entre",
+    "start": 13.82,
+    "end": 14.135,
+    "id": "w37"
+  },
+  {
+    "text": "els",
+    "start": 14.135,
+    "end": 14.45,
+    "id": "w38"
+  },
+  {
+    "text": "dos",
+    "start": 14.45,
+    "end": 14.56,
+    "id": "w39"
+  },
+  {
+    "text": "mecanismes",
+    "start": 14.57,
+    "end": 15.23,
+    "id": "w40"
+  },
+  {
+    "text": "trobem",
+    "start": 15.23,
+    "end": 15.62,
+    "id": "w41"
+  },
+  {
+    "text": "els",
+    "start": 15.62,
+    "end": 15.82,
+    "id": "w42"
+  },
+  {
+    "text": "fagòcits,",
+    "start": 15.82,
+    "end": 16.46,
+    "id": "w43"
+  },
+  {
+    "text": "com",
+    "start": 16.46,
+    "end": 16.66,
+    "id": "w44"
+  },
+  {
+    "text": "els",
+    "start": 16.66,
+    "end": 16.86,
+    "id": "w45"
+  },
+  {
+    "text": "neutròfils",
+    "start": 16.86,
+    "end": 17.51,
+    "id": "w46"
+  },
+  {
+    "text": "i",
+    "start": 17.51,
+    "end": 17.57,
+    "id": "w47"
+  },
+  {
+    "text": "els",
+    "start": 17.57,
+    "end": 17.77,
+    "id": "w48"
+  },
+  {
+    "text": "macròfags,",
+    "start": 17.77,
+    "end": 18.66,
+    "id": "w49"
+  },
+  {
+    "text": "que",
+    "start": 18.79,
+    "end": 18.85,
+    "id": "w50"
+  },
+  {
+    "text": "poden",
+    "start": 18.85,
+    "end": 19.16,
+    "id": "w51"
+  },
+  {
+    "text": "reconèixer,",
+    "start": 19.2,
+    "end": 19.88,
+    "id": "w52"
+  },
+  {
+    "text": "englobar",
+    "start": 19.91,
+    "end": 20.4,
+    "id": "w53"
+  },
+  {
+    "text": "i",
+    "start": 20.4,
+    "end": 20.46,
+    "id": "w54"
+  },
+  {
+    "text": "destruir",
+    "start": 20.46,
+    "end": 20.96,
+    "id": "w55"
+  },
+  {
+    "text": "microorganismes",
+    "start": 20.96,
+    "end": 21.91,
+    "id": "w56"
+  },
+  {
+    "text": "mitjans",
+    "start": 21.91,
+    "end": 22.35,
+    "id": "w57"
+  },
+  {
+    "text": "en",
+    "start": 22.35,
+    "end": 22.47,
+    "id": "w58"
+  },
+  {
+    "text": "fagocitosi.",
+    "start": 22.47,
+    "end": 23.44,
+    "id": "w59"
+  },
+  {
+    "text": "També",
+    "start": 23.44,
+    "end": 24.09,
+    "id": "w60"
+  },
+  {
+    "text": "participen",
+    "start": 24.09,
+    "end": 24.5,
+    "id": "w61"
+  },
+  {
+    "text": "les",
+    "start": 24.5,
+    "end": 24.71,
+    "id": "w62"
+  },
+  {
+    "text": "cèl·lules",
+    "start": 24.71,
+    "end": 25.34,
+    "id": "w63"
+  },
+  {
+    "text": "NK,",
+    "start": 25.34,
+    "end": 25.62,
+    "id": "w64"
+  },
+  {
+    "text": "que",
+    "start": 25.62,
+    "end": 25.83,
+    "id": "w65"
+  },
+  {
+    "text": "poden",
+    "start": 25.83,
+    "end": 26.16,
+    "id": "w66"
+  },
+  {
+    "text": "alimentar",
+    "start": 26.21,
+    "end": 26.82,
+    "id": "w67"
+  },
+  {
+    "text": "cèl·lules",
+    "start": 26.82,
+    "end": 27.42,
+    "id": "w68"
+  },
+  {
+    "text": "infectades",
+    "start": 27.49,
+    "end": 28.24,
+    "id": "w69"
+  },
+  {
+    "text": "i",
+    "start": 28.24,
+    "end": 28.29,
+    "id": "w70"
+  },
+  {
+    "text": "el",
+    "start": 28.29,
+    "end": 28.39,
+    "id": "w71"
+  },
+  {
+    "text": "sistema",
+    "start": 28.39,
+    "end": 28.74,
+    "id": "w72"
+  },
+  {
+    "text": "de",
+    "start": 28.74,
+    "end": 28.84,
+    "id": "w73"
+  },
+  {
+    "text": "complement,",
+    "start": 28.84,
+    "end": 29.36,
+    "id": "w74"
+  },
+  {
+    "text": "format",
+    "start": 29.36,
+    "end": 29.8,
+    "id": "w75"
+  },
+  {
+    "text": "per",
+    "start": 29.8,
+    "end": 29.97,
+    "id": "w76"
+  },
+  {
+    "text": "proteïnes",
+    "start": 29.97,
+    "end": 30.57,
+    "id": "w77"
+  },
+  {
+    "text": "que",
+    "start": 30.57,
+    "end": 30.77,
+    "id": "w78"
+  },
+  {
+    "text": "circulen",
+    "start": 30.77,
+    "end": 31.3,
+    "id": "w79"
+  },
+  {
+    "text": "per",
+    "start": 31.3,
+    "end": 31.46,
+    "id": "w80"
+  },
+  {
+    "text": "la",
+    "start": 31.51,
+    "end": 31.64,
+    "id": "w81"
+  },
+  {
+    "text": "sang",
+    "start": 31.64,
+    "end": 31.89,
+    "id": "w82"
+  },
+  {
+    "text": "i",
+    "start": 31.89,
+    "end": 32.02,
+    "id": "w83"
+  },
+  {
+    "text": "faciliten",
+    "start": 32.02,
+    "end": 32.58,
+    "id": "w84"
+  },
+  {
+    "text": "l'eliminació",
+    "start": 32.58,
+    "end": 33.32,
+    "id": "w85"
+  },
+  {
+    "text": "de",
+    "start": 33.43,
+    "end": 33.5,
+    "id": "w86"
+  },
+  {
+    "text": "microorganismes.",
+    "start": 33.5,
+    "end": 34.84,
+    "id": "w87"
+  },
+  {
+    "text": "Aquesta",
+    "start": 34.84,
+    "end": 35.61,
+    "id": "w88"
+  },
+  {
+    "text": "resposta",
+    "start": 35.61,
+    "end": 35.81,
+    "id": "w89"
+  },
+  {
+    "text": "és",
+    "start": 35.81,
+    "end": 36,
+    "id": "w90"
+  },
+  {
+    "text": "ràpida",
+    "start": 36,
+    "end": 36.25,
+    "id": "w91"
+  },
+  {
+    "text": "i",
+    "start": 36.34,
+    "end": 36.37,
+    "id": "w92"
+  },
+  {
+    "text": "essencial",
+    "start": 36.37,
+    "end": 36.95,
+    "id": "w93"
+  },
+  {
+    "text": "per",
+    "start": 36.95,
+    "end": 37.14,
+    "id": "w94"
+  },
+  {
+    "text": "intentar",
+    "start": 37.14,
+    "end": 37.66,
+    "id": "w95"
+  },
+  {
+    "text": "controlar",
+    "start": 37.66,
+    "end": 38.23,
+    "id": "w96"
+  },
+  {
+    "text": "la",
+    "start": 38.24,
+    "end": 38.35,
+    "id": "w97"
+  },
+  {
+    "text": "infecció",
+    "start": 38.42,
+    "end": 38.83,
+    "id": "w98"
+  },
+  {
+    "text": "des",
+    "start": 38.88,
+    "end": 39.07,
+    "id": "w99"
+  },
+  {
+    "text": "del",
+    "start": 39.07,
+    "end": 39.26,
+    "id": "w100"
+  },
+  {
+    "text": "primer",
+    "start": 39.26,
+    "end": 39.54,
+    "id": "w101"
+  },
+  {
+    "text": "moment,",
+    "start": 39.65,
+    "end": 40.28,
+    "id": "w102"
+  },
+  {
+    "text": "tanmateix",
+    "start": 40.74,
+    "end": 41,
+    "id": "w103"
+  },
+  {
+    "text": "no",
+    "start": 41,
+    "end": 41.18,
+    "id": "w104"
+  },
+  {
+    "text": "generar",
+    "start": 41.18,
+    "end": 41.64,
+    "id": "w105"
+  },
+  {
+    "text": "la",
+    "start": 41.73,
+    "end": 41.86,
+    "id": "w106"
+  },
+  {
+    "text": "mateixa",
+    "start": 41.89,
+    "end": 42.44,
+    "id": "w107"
+  },
+  {
+    "text": "memòria",
+    "start": 42.44,
+    "end": 43,
+    "id": "w108"
+  },
+  {
+    "text": "específica",
+    "start": 43,
+    "end": 43.8,
+    "id": "w109"
+  },
+  {
+    "text": "i",
+    "start": 43.8,
+    "end": 43.88,
+    "id": "w110"
+  },
+  {
+    "text": "duradora",
+    "start": 43.88,
+    "end": 44.51,
+    "id": "w111"
+  },
+  {
+    "text": "que",
+    "start": 44.55,
+    "end": 44.7,
+    "id": "w112"
+  },
+  {
+    "text": "la",
+    "start": 44.81,
+    "end": 44.92,
+    "id": "w113"
+  },
+  {
+    "text": "resposta",
+    "start": 44.92,
+    "end": 45.56,
+    "id": "w114"
+  },
+  {
+    "text": "adaptativa.",
+    "start": 45.56,
+    "end": 46.63,
+    "id": "w115"
+  },
+  {
+    "text": "Perquè",
+    "start": 46.63,
+    "end": 47.23,
+    "id": "w116"
+  },
+  {
+    "text": "totes",
+    "start": 47.23,
+    "end": 47.83,
+    "id": "w117"
+  },
+  {
+    "text": "aquestes",
+    "start": 47.83,
+    "end": 47.97,
+    "id": "w118"
+  },
+  {
+    "text": "defenses",
+    "start": 47.97,
+    "end": 48.53,
+    "id": "w119"
+  },
+  {
+    "text": "puguin",
+    "start": 48.53,
+    "end": 48.95,
+    "id": "w120"
+  },
+  {
+    "text": "treballar",
+    "start": 48.95,
+    "end": 49.56,
+    "id": "w121"
+  },
+  {
+    "text": "coordinadament,",
+    "start": 49.61,
+    "end": 50.71,
+    "id": "w122"
+  },
+  {
+    "text": "necessiten",
+    "start": 50.76,
+    "end": 51.42,
+    "id": "w123"
+  },
+  {
+    "text": "comunicar-se",
+    "start": 51.42,
+    "end": 52.2,
+    "id": "w124"
+  },
+  {
+    "text": "entre",
+    "start": 52.2,
+    "end": 52.53,
+    "id": "w125"
+  },
+  {
+    "text": "aigües.",
+    "start": 52.53,
+    "end": 52.96,
+    "id": "w126"
+  },
+  {
+    "text": "Ho",
+    "start": 52.96,
+    "end": 53.21,
+    "id": "w127"
+  },
+  {
+    "text": "fan",
+    "start": 53.21,
+    "end": 53.29,
+    "id": "w128"
+  },
+  {
+    "text": "mitjançant",
+    "start": 53.29,
+    "end": 53.85,
+    "id": "w129"
+  },
+  {
+    "text": "unes",
+    "start": 53.94,
+    "end": 54.19,
+    "id": "w130"
+  },
+  {
+    "text": "petites",
+    "start": 54.19,
+    "end": 54.65,
+    "id": "w131"
+  },
+  {
+    "text": "proteïnes",
+    "start": 54.65,
+    "end": 55.23,
+    "id": "w132"
+  },
+  {
+    "text": "en",
+    "start": 55.23,
+    "end": 55.36,
+    "id": "w133"
+  },
+  {
+    "text": "un",
+    "start": 55.36,
+    "end": 55.46,
+    "id": "w134"
+  },
+  {
+    "text": "menú",
+    "start": 55.57,
+    "end": 55.71,
+    "id": "w135"
+  },
+  {
+    "text": "de",
+    "start": 55.83,
+    "end": 55.88,
+    "id": "w136"
+  },
+  {
+    "text": "citocines.",
+    "start": 55.88,
+    "end": 56.76,
+    "id": "w137"
+  },
+  {
+    "text": "Aquestes",
+    "start": 57.16,
+    "end": 57.2,
+    "id": "w138"
+  },
+  {
+    "text": "molècules",
+    "start": 57.21,
+    "end": 57.71,
+    "id": "w139"
+  },
+  {
+    "text": "funcionen",
+    "start": 57.71,
+    "end": 58.22,
+    "id": "w140"
+  },
+  {
+    "text": "com",
+    "start": 58.22,
+    "end": 58.39,
+    "id": "w141"
+  },
+  {
+    "text": "a",
+    "start": 58.39,
+    "end": 58.44,
+    "id": "w142"
+  },
+  {
+    "text": "missatges.",
+    "start": 58.44,
+    "end": 59.16,
+    "id": "w143"
+  },
+  {
+    "text": "Poden",
+    "start": 59.39,
+    "end": 59.87,
+    "id": "w144"
+  },
+  {
+    "text": "activar",
+    "start": 59.87,
+    "end": 60.58,
+    "id": "w145"
+  },
+  {
+    "text": "altres",
+    "start": 60.58,
+    "end": 61.18,
+    "id": "w146"
+  },
+  {
+    "text": "cèl·lules,",
+    "start": 61.19,
+    "end": 62.36,
+    "id": "w147"
+  },
+  {
+    "text": "atreure-les",
+    "start": 62.36,
+    "end": 63.02,
+    "id": "w148"
+  },
+  {
+    "text": "cap",
+    "start": 63.02,
+    "end": 63.2,
+    "id": "w149"
+  },
+  {
+    "text": "al",
+    "start": 63.2,
+    "end": 63.32,
+    "id": "w150"
+  },
+  {
+    "text": "lloc",
+    "start": 63.32,
+    "end": 63.56,
+    "id": "w151"
+  },
+  {
+    "text": "de",
+    "start": 63.56,
+    "end": 63.68,
+    "id": "w152"
+  },
+  {
+    "text": "la",
+    "start": 63.68,
+    "end": 63.8,
+    "id": "w153"
+  },
+  {
+    "text": "infecció",
+    "start": 63.8,
+    "end": 64.36,
+    "id": "w154"
+  },
+  {
+    "text": "o",
+    "start": 64.36,
+    "end": 64.48,
+    "id": "w155"
+  },
+  {
+    "text": "regular",
+    "start": 64.48,
+    "end": 64.92,
+    "id": "w156"
+  },
+  {
+    "text": "la",
+    "start": 64.92,
+    "end": 65.03,
+    "id": "w157"
+  },
+  {
+    "text": "intensitat",
+    "start": 65.03,
+    "end": 65.55,
+    "id": "w158"
+  },
+  {
+    "text": "de",
+    "start": 65.64,
+    "end": 65.66,
+    "id": "w159"
+  },
+  {
+    "text": "la",
+    "start": 65.66,
+    "end": 65.72,
+    "id": "w160"
+  },
+  {
+    "text": "resposta",
+    "start": 65.72,
+    "end": 65.9,
+    "id": "w161"
+  },
+  {
+    "text": "immunitària.",
+    "start": 66,
+    "end": 67.19,
+    "id": "w162"
+  },
+  {
+    "text": "Després",
+    "start": 67.56,
+    "end": 67.73,
+    "id": "w163"
+  },
+  {
+    "text": "de",
+    "start": 67.73,
+    "end": 67.84,
+    "id": "w164"
+  },
+  {
+    "text": "l'ainata,",
+    "start": 67.92,
+    "end": 68.46,
+    "id": "w165"
+  },
+  {
+    "text": "arriba",
+    "start": 68.55,
+    "end": 68.92,
+    "id": "w166"
+  },
+  {
+    "text": "la",
+    "start": 68.92,
+    "end": 69.05,
+    "id": "w167"
+  },
+  {
+    "text": "immunitat",
+    "start": 69.05,
+    "end": 69.66,
+    "id": "w168"
+  },
+  {
+    "text": "específica",
+    "start": 69.66,
+    "end": 70.33,
+    "id": "w169"
+  },
+  {
+    "text": "o",
+    "start": 70.33,
+    "end": 70.4,
+    "id": "w170"
+  },
+  {
+    "text": "adaptativa,",
+    "start": 70.4,
+    "end": 71.27,
+    "id": "w171"
+  },
+  {
+    "text": "on",
+    "start": 71.27,
+    "end": 71.38,
+    "id": "w172"
+  },
+  {
+    "text": "es",
+    "start": 71.38,
+    "end": 71.49,
+    "id": "w173"
+  },
+  {
+    "text": "prepara",
+    "start": 71.49,
+    "end": 71.88,
+    "id": "w174"
+  },
+  {
+    "text": "una",
+    "start": 71.88,
+    "end": 72.05,
+    "id": "w175"
+  },
+  {
+    "text": "resposta",
+    "start": 72.05,
+    "end": 72.49,
+    "id": "w176"
+  },
+  {
+    "text": "molt",
+    "start": 72.54,
+    "end": 72.72,
+    "id": "w177"
+  },
+  {
+    "text": "més",
+    "start": 72.72,
+    "end": 72.88,
+    "id": "w178"
+  },
+  {
+    "text": "especialitzada.",
+    "start": 72.98,
+    "end": 73.9,
+    "id": "w179"
+  },
+  {
+    "text": "Les",
+    "start": 73.9,
+    "end": 74.64,
+    "id": "w180"
+  },
+  {
+    "text": "cèl·lules",
+    "start": 74.64,
+    "end": 74.74,
+    "id": "w181"
+  },
+  {
+    "text": "entrítiques",
+    "start": 75.02,
+    "end": 75.52,
+    "id": "w182"
+  },
+  {
+    "text": "capten",
+    "start": 75.52,
+    "end": 75.94,
+    "id": "w183"
+  },
+  {
+    "text": "fragments",
+    "start": 75.94,
+    "end": 76.57,
+    "id": "w184"
+  },
+  {
+    "text": "dels",
+    "start": 76.57,
+    "end": 76.86,
+    "id": "w185"
+  },
+  {
+    "text": "microorganismes,",
+    "start": 76.86,
+    "end": 78.16,
+    "id": "w186"
+  },
+  {
+    "text": "els",
+    "start": 78.16,
+    "end": 78.36,
+    "id": "w187"
+  },
+  {
+    "text": "processen",
+    "start": 78.36,
+    "end": 78.96,
+    "id": "w188"
+  },
+  {
+    "text": "i",
+    "start": 78.96,
+    "end": 79.1,
+    "id": "w189"
+  },
+  {
+    "text": "es",
+    "start": 79.1,
+    "end": 79.24,
+    "id": "w190"
+  },
+  {
+    "text": "presenten",
+    "start": 79.24,
+    "end": 79.87,
+    "id": "w191"
+  },
+  {
+    "text": "als",
+    "start": 79.87,
+    "end": 80.08,
+    "id": "w192"
+  },
+  {
+    "text": "linfòcits",
+    "start": 80.08,
+    "end": 80.69,
+    "id": "w193"
+  },
+  {
+    "text": "T,",
+    "start": 80.71,
+    "end": 80.85,
+    "id": "w194"
+  },
+  {
+    "text": "als",
+    "start": 80.92,
+    "end": 81.01,
+    "id": "w195"
+  },
+  {
+    "text": "ganglions",
+    "start": 81.1,
+    "end": 81.53,
+    "id": "w196"
+  },
+  {
+    "text": "linfàtics.",
+    "start": 81.53,
+    "end": 82.14,
+    "id": "w197"
+  },
+  {
+    "text": "Aquests",
+    "start": 82.14,
+    "end": 83.15,
+    "id": "w198"
+  },
+  {
+    "text": "fragments",
+    "start": 83.15,
+    "end": 83.24,
+    "id": "w199"
+  },
+  {
+    "text": "s'anomenen",
+    "start": 83.24,
+    "end": 83.88,
+    "id": "w200"
+  },
+  {
+    "text": "antigens,",
+    "start": 83.88,
+    "end": 84.54,
+    "id": "w201"
+  },
+  {
+    "text": "que",
+    "start": 84.58,
+    "end": 84.79,
+    "id": "w202"
+  },
+  {
+    "text": "el",
+    "start": 84.79,
+    "end": 84.93,
+    "id": "w203"
+  },
+  {
+    "text": "linfòcit",
+    "start": 84.93,
+    "end": 85.49,
+    "id": "w204"
+  },
+  {
+    "text": "disposa",
+    "start": 85.56,
+    "end": 85.97,
+    "id": "w205"
+  },
+  {
+    "text": "a",
+    "start": 86.02,
+    "end": 86.05,
+    "id": "w206"
+  },
+  {
+    "text": "receptors",
+    "start": 86.05,
+    "end": 86.68,
+    "id": "w207"
+  },
+  {
+    "text": "capaços",
+    "start": 86.79,
+    "end": 87.18,
+    "id": "w208"
+  },
+  {
+    "text": "de",
+    "start": 87.18,
+    "end": 87.32,
+    "id": "w209"
+  },
+  {
+    "text": "reconèixer",
+    "start": 87.32,
+    "end": 88.06,
+    "id": "w210"
+  },
+  {
+    "text": "un",
+    "start": 88.14,
+    "end": 88.23,
+    "id": "w211"
+  },
+  {
+    "text": "antigen",
+    "start": 88.23,
+    "end": 88.6,
+    "id": "w212"
+  },
+  {
+    "text": "determinat.",
+    "start": 88.6,
+    "end": 89.26,
+    "id": "w213"
+  },
+  {
+    "text": "Quan",
+    "start": 89.26,
+    "end": 89.59,
+    "id": "w214"
+  },
+  {
+    "text": "un",
+    "start": 89.59,
+    "end": 89.92,
+    "id": "w215"
+  },
+  {
+    "text": "linfòcit",
+    "start": 89.92,
+    "end": 90.4,
+    "id": "w216"
+  },
+  {
+    "text": "troba",
+    "start": 90.4,
+    "end": 90.78,
+    "id": "w217"
+  },
+  {
+    "text": "l'antigen",
+    "start": 90.78,
+    "end": 91.46,
+    "id": "w218"
+  },
+  {
+    "text": "que",
+    "start": 91.46,
+    "end": 91.69,
+    "id": "w219"
+  },
+  {
+    "text": "encaixa",
+    "start": 91.69,
+    "end": 92.2,
+    "id": "w220"
+  },
+  {
+    "text": "amb",
+    "start": 92.31,
+    "end": 92.45,
+    "id": "w221"
+  },
+  {
+    "text": "el",
+    "start": 92.57,
+    "end": 92.61,
+    "id": "w222"
+  },
+  {
+    "text": "seu",
+    "start": 92.61,
+    "end": 92.84,
+    "id": "w223"
+  },
+  {
+    "text": "receptor",
+    "start": 92.84,
+    "end": 93.47,
+    "id": "w224"
+  },
+  {
+    "text": "i",
+    "start": 93.47,
+    "end": 93.54,
+    "id": "w225"
+  },
+  {
+    "text": "rep",
+    "start": 93.54,
+    "end": 93.77,
+    "id": "w226"
+  },
+  {
+    "text": "els",
+    "start": 93.77,
+    "end": 94,
+    "id": "w227"
+  },
+  {
+    "text": "senyals",
+    "start": 94,
+    "end": 94.53,
+    "id": "w228"
+  },
+  {
+    "text": "d'activació",
+    "start": 94.53,
+    "end": 95.37,
+    "id": "w229"
+  },
+  {
+    "text": "necessaris,",
+    "start": 95.37,
+    "end": 96.29,
+    "id": "w230"
+  },
+  {
+    "text": "comença",
+    "start": 96.38,
+    "end": 96.84,
+    "id": "w231"
+  },
+  {
+    "text": "a",
+    "start": 96.84,
+    "end": 96.97,
+    "id": "w232"
+  },
+  {
+    "text": "multiplicar-se.",
+    "start": 96.97,
+    "end": 98.54,
+    "id": "w233"
+  },
+  {
+    "text": "Aquest",
+    "start": 98.75,
+    "end": 98.96,
+    "id": "w234"
+  },
+  {
+    "text": "procés",
+    "start": 99.16,
+    "end": 99.39,
+    "id": "w235"
+  },
+  {
+    "text": "s'anomena",
+    "start": 99.39,
+    "end": 100.03,
+    "id": "w236"
+  },
+  {
+    "text": "expansió",
+    "start": 100.03,
+    "end": 100.6,
+    "id": "w237"
+  },
+  {
+    "text": "cronal.",
+    "start": 100.6,
+    "end": 101.25,
+    "id": "w238"
+  },
+  {
+    "text": "D'aquesta",
+    "start": 101.86,
+    "end": 102,
+    "id": "w239"
+  },
+  {
+    "text": "manera,",
+    "start": 102.29,
+    "end": 102.53,
+    "id": "w240"
+  },
+  {
+    "text": "l'organisme",
+    "start": 102.62,
+    "end": 103.46,
+    "id": "w241"
+  },
+  {
+    "text": "conserveix",
+    "start": 103.46,
+    "end": 104.14,
+    "id": "w242"
+  },
+  {
+    "text": "en",
+    "start": 104.25,
+    "end": 104.39,
+    "id": "w243"
+  },
+  {
+    "text": "moltes",
+    "start": 104.39,
+    "end": 104.85,
+    "id": "w244"
+  },
+  {
+    "text": "cèl·lules",
+    "start": 104.85,
+    "end": 105.51,
+    "id": "w245"
+  },
+  {
+    "text": "capaces",
+    "start": 105.51,
+    "end": 106.05,
+    "id": "w246"
+  },
+  {
+    "text": "de",
+    "start": 106.05,
+    "end": 106.2,
+    "id": "w247"
+  },
+  {
+    "text": "participar",
+    "start": 106.2,
+    "end": 106.98,
+    "id": "w248"
+  },
+  {
+    "text": "en",
+    "start": 106.98,
+    "end": 107.13,
+    "id": "w249"
+  },
+  {
+    "text": "una",
+    "start": 107.13,
+    "end": 107.36,
+    "id": "w250"
+  },
+  {
+    "text": "resposta",
+    "start": 107.36,
+    "end": 107.99,
+    "id": "w251"
+  },
+  {
+    "text": "dirigida",
+    "start": 107.99,
+    "end": 108.58,
+    "id": "w252"
+  },
+  {
+    "text": "contra",
+    "start": 108.66,
+    "end": 109.08,
+    "id": "w253"
+  },
+  {
+    "text": "agent",
+    "start": 109.08,
+    "end": 109.47,
+    "id": "w254"
+  },
+  {
+    "text": "infecciós.",
+    "start": 109.47,
+    "end": 110.62,
+    "id": "w255"
+  },
+  {
+    "text": "Hi",
+    "start": 110.62,
+    "end": 110.833,
+    "id": "w256"
+  },
+  {
+    "text": "ha",
+    "start": 110.833,
+    "end": 111.047,
+    "id": "w257"
+  },
+  {
+    "text": "dos",
+    "start": 111.047,
+    "end": 111.26,
+    "id": "w258"
+  },
+  {
+    "text": "tipus",
+    "start": 111.26,
+    "end": 111.38,
+    "id": "w259"
+  },
+  {
+    "text": "de",
+    "start": 111.39,
+    "end": 111.52,
+    "id": "w260"
+  },
+  {
+    "text": "respostes",
+    "start": 111.68,
+    "end": 112.1,
+    "id": "w261"
+  },
+  {
+    "text": "que",
+    "start": 112.1,
+    "end": 112.29,
+    "id": "w262"
+  },
+  {
+    "text": "tant",
+    "start": 112.29,
+    "end": 112.55,
+    "id": "w263"
+  },
+  {
+    "text": "una",
+    "start": 112.55,
+    "end": 112.74,
+    "id": "w264"
+  },
+  {
+    "text": "com",
+    "start": 112.74,
+    "end": 112.93,
+    "id": "w265"
+  },
+  {
+    "text": "l'altra",
+    "start": 112.93,
+    "end": 113.34,
+    "id": "w266"
+  },
+  {
+    "text": "participen",
+    "start": 113.39,
+    "end": 114.01,
+    "id": "w267"
+  },
+  {
+    "text": "en",
+    "start": 114.08,
+    "end": 114.17,
+    "id": "w268"
+  },
+  {
+    "text": "la",
+    "start": 114.17,
+    "end": 114.3,
+    "id": "w269"
+  },
+  {
+    "text": "defensa",
+    "start": 114.3,
+    "end": 114.75,
+    "id": "w270"
+  },
+  {
+    "text": "contra",
+    "start": 114.75,
+    "end": 115.14,
+    "id": "w271"
+  },
+  {
+    "text": "el",
+    "start": 115.14,
+    "end": 115.2,
+    "id": "w272"
+  },
+  {
+    "text": "xarampió.",
+    "start": 115.3,
+    "end": 116.14,
+    "id": "w273"
+  },
+  {
+    "text": "La",
+    "start": 116.17,
+    "end": 116.25,
+    "id": "w274"
+  },
+  {
+    "text": "resposta",
+    "start": 116.57,
+    "end": 116.7,
+    "id": "w275"
+  },
+  {
+    "text": "humoral,",
+    "start": 116.7,
+    "end": 117.2,
+    "id": "w276"
+  },
+  {
+    "text": "els",
+    "start": 117.2,
+    "end": 117.37,
+    "id": "w277"
+  },
+  {
+    "text": "plasmòcits,",
+    "start": 117.37,
+    "end": 117.96,
+    "id": "w278"
+  },
+  {
+    "text": "produeixen...",
+    "start": 118,
+    "end": 119.14,
+    "id": "w279"
+  },
+  {
+    "text": "L'anticossus,",
+    "start": 119.39,
+    "end": 120.2,
+    "id": "w280"
+  },
+  {
+    "text": "que",
+    "start": 120.2,
+    "end": 120.38,
+    "id": "w281"
+  },
+  {
+    "text": "soneixen",
+    "start": 120.38,
+    "end": 120.86,
+    "id": "w282"
+  },
+  {
+    "text": "els",
+    "start": 120.86,
+    "end": 121.04,
+    "id": "w283"
+  },
+  {
+    "text": "virus",
+    "start": 121.04,
+    "end": 121.34,
+    "id": "w284"
+  },
+  {
+    "text": "que",
+    "start": 121.34,
+    "end": 121.52,
+    "id": "w285"
+  },
+  {
+    "text": "circulen",
+    "start": 121.52,
+    "end": 121.89,
+    "id": "w286"
+  },
+  {
+    "text": "fora",
+    "start": 122.01,
+    "end": 122.24,
+    "id": "w287"
+  },
+  {
+    "text": "de",
+    "start": 122.24,
+    "end": 122.36,
+    "id": "w288"
+  },
+  {
+    "text": "les",
+    "start": 122.36,
+    "end": 122.54,
+    "id": "w289"
+  },
+  {
+    "text": "cèl·lules",
+    "start": 122.54,
+    "end": 123.08,
+    "id": "w290"
+  },
+  {
+    "text": "i",
+    "start": 123.08,
+    "end": 123.13,
+    "id": "w291"
+  },
+  {
+    "text": "ajuden",
+    "start": 123.17,
+    "end": 123.5,
+    "id": "w292"
+  },
+  {
+    "text": "a",
+    "start": 123.5,
+    "end": 123.56,
+    "id": "w293"
+  },
+  {
+    "text": "neutralitzar-los.",
+    "start": 123.56,
+    "end": 124.7,
+    "id": "w294"
+  },
+  {
+    "text": "La",
+    "start": 124.7,
+    "end": 125.19,
+    "id": "w295"
+  },
+  {
+    "text": "resposta",
+    "start": 125.19,
+    "end": 125.4,
+    "id": "w296"
+  },
+  {
+    "text": "celular,",
+    "start": 125.6,
+    "end": 126.01,
+    "id": "w297"
+  },
+  {
+    "text": "els",
+    "start": 126.01,
+    "end": 126.21,
+    "id": "w298"
+  },
+  {
+    "text": "linfòcits",
+    "start": 126.21,
+    "end": 126.8,
+    "id": "w299"
+  },
+  {
+    "text": "T,",
+    "start": 126.8,
+    "end": 126.98,
+    "id": "w300"
+  },
+  {
+    "text": "citotòxics,",
+    "start": 127.03,
+    "end": 127.69,
+    "id": "w301"
+  },
+  {
+    "text": "reconeixen",
+    "start": 127.81,
+    "end": 128.41,
+    "id": "w302"
+  },
+  {
+    "text": "i",
+    "start": 128.46,
+    "end": 128.51,
+    "id": "w303"
+  },
+  {
+    "text": "destrueixen",
+    "start": 128.51,
+    "end": 129.24,
+    "id": "w304"
+  },
+  {
+    "text": "les",
+    "start": 129.24,
+    "end": 129.44,
+    "id": "w305"
+  },
+  {
+    "text": "cèl·lules",
+    "start": 129.44,
+    "end": 130.02,
+    "id": "w306"
+  },
+  {
+    "text": "que",
+    "start": 130.02,
+    "end": 130.22,
+    "id": "w307"
+  },
+  {
+    "text": "ja",
+    "start": 130.22,
+    "end": 130.35,
+    "id": "w308"
+  },
+  {
+    "text": "han",
+    "start": 130.35,
+    "end": 130.5,
+    "id": "w309"
+  },
+  {
+    "text": "estat",
+    "start": 130.58,
+    "end": 130.89,
+    "id": "w310"
+  },
+  {
+    "text": "infectades",
+    "start": 130.89,
+    "end": 131.52,
+    "id": "w311"
+  },
+  {
+    "text": "pel",
+    "start": 131.62,
+    "end": 131.7,
+    "id": "w312"
+  },
+  {
+    "text": "virus.",
+    "start": 131.8,
+    "end": 132.64,
+    "id": "w313"
+  },
+  {
+    "text": "Però",
+    "start": 132.64,
+    "end": 132.955,
+    "id": "w314"
+  },
+  {
+    "text": "la",
+    "start": 132.955,
+    "end": 133.27,
+    "id": "w315"
+  },
+  {
+    "text": "immunitat",
+    "start": 133.27,
+    "end": 133.77,
+    "id": "w316"
+  },
+  {
+    "text": "específica",
+    "start": 133.77,
+    "end": 134.53,
+    "id": "w317"
+  },
+  {
+    "text": "té",
+    "start": 134.53,
+    "end": 134.65,
+    "id": "w318"
+  },
+  {
+    "text": "un",
+    "start": 134.7,
+    "end": 134.83,
+    "id": "w319"
+  },
+  {
+    "text": "altre",
+    "start": 134.83,
+    "end": 135.18,
+    "id": "w320"
+  },
+  {
+    "text": "avantatge",
+    "start": 135.2,
+    "end": 135.8,
+    "id": "w321"
+  },
+  {
+    "text": "molt",
+    "start": 135.9,
+    "end": 136.19,
+    "id": "w322"
+  },
+  {
+    "text": "important,",
+    "start": 136.19,
+    "end": 137.01,
+    "id": "w323"
+  },
+  {
+    "text": "la",
+    "start": 137.05,
+    "end": 137.18,
+    "id": "w324"
+  },
+  {
+    "text": "memòria",
+    "start": 137.18,
+    "end": 137.71,
+    "id": "w325"
+  },
+  {
+    "text": "immunològica.",
+    "start": 137.71,
+    "end": 138.98,
+    "id": "w326"
+  },
+  {
+    "text": "Després",
+    "start": 138.98,
+    "end": 139.52,
+    "id": "w327"
+  },
+  {
+    "text": "d'una",
+    "start": 139.52,
+    "end": 139.75,
+    "id": "w328"
+  },
+  {
+    "text": "primera",
+    "start": 139.96,
+    "end": 140.2,
+    "id": "w329"
+  },
+  {
+    "text": "exposició",
+    "start": 140.28,
+    "end": 140.8,
+    "id": "w330"
+  },
+  {
+    "text": "en",
+    "start": 140.8,
+    "end": 140.93,
+    "id": "w331"
+  },
+  {
+    "text": "antigen,",
+    "start": 140.93,
+    "end": 141.52,
+    "id": "w332"
+  },
+  {
+    "text": "una",
+    "start": 141.52,
+    "end": 141.72,
+    "id": "w333"
+  },
+  {
+    "text": "part",
+    "start": 141.72,
+    "end": 141.98,
+    "id": "w334"
+  },
+  {
+    "text": "dels",
+    "start": 141.98,
+    "end": 142.24,
+    "id": "w335"
+  },
+  {
+    "text": "linfòcits",
+    "start": 142.24,
+    "end": 142.77,
+    "id": "w336"
+  },
+  {
+    "text": "activats",
+    "start": 142.82,
+    "end": 143.29,
+    "id": "w337"
+  },
+  {
+    "text": "es",
+    "start": 143.33,
+    "end": 143.45,
+    "id": "w338"
+  },
+  {
+    "text": "converteixen",
+    "start": 143.45,
+    "end": 144.24,
+    "id": "w339"
+  },
+  {
+    "text": "en",
+    "start": 144.24,
+    "end": 144.37,
+    "id": "w340"
+  },
+  {
+    "text": "cèl·lules",
+    "start": 144.37,
+    "end": 144.86,
+    "id": "w341"
+  },
+  {
+    "text": "de",
+    "start": 144.94,
+    "end": 145.06,
+    "id": "w342"
+  },
+  {
+    "text": "memòria.",
+    "start": 145.06,
+    "end": 145.88,
+    "id": "w343"
+  },
+  {
+    "text": "Això",
+    "start": 145.95,
+    "end": 146.16,
+    "id": "w344"
+  },
+  {
+    "text": "permet",
+    "start": 146.36,
+    "end": 146.52,
+    "id": "w345"
+  },
+  {
+    "text": "que,",
+    "start": 146.52,
+    "end": 146.82,
+    "id": "w346"
+  },
+  {
+    "text": "si",
+    "start": 146.82,
+    "end": 146.94,
+    "id": "w347"
+  },
+  {
+    "text": "el",
+    "start": 146.94,
+    "end": 147.04,
+    "id": "w348"
+  },
+  {
+    "text": "mateix",
+    "start": 147.07,
+    "end": 147.42,
+    "id": "w349"
+  },
+  {
+    "text": "microorganisme",
+    "start": 147.42,
+    "end": 148.2,
+    "id": "w350"
+  },
+  {
+    "text": "torna",
+    "start": 148.31,
+    "end": 148.45,
+    "id": "w351"
+  },
+  {
+    "text": "a...",
+    "start": 148.57,
+    "end": 149.17,
+    "id": "w352"
+  },
+  {
+    "text": "entrar",
+    "start": 149.63,
+    "end": 149.74,
+    "id": "w353"
+  },
+  {
+    "text": "a",
+    "start": 149.74,
+    "end": 149.83,
+    "id": "w354"
+  },
+  {
+    "text": "l'organisme,",
+    "start": 149.83,
+    "end": 151,
+    "id": "w355"
+  },
+  {
+    "text": "el",
+    "start": 151,
+    "end": 151.11,
+    "id": "w356"
+  },
+  {
+    "text": "sistema",
+    "start": 151.11,
+    "end": 151.48,
+    "id": "w357"
+  },
+  {
+    "text": "immunitari",
+    "start": 151.49,
+    "end": 151.97,
+    "id": "w358"
+  },
+  {
+    "text": "pugui",
+    "start": 152.04,
+    "end": 152.32,
+    "id": "w359"
+  },
+  {
+    "text": "reconèixer",
+    "start": 152.32,
+    "end": 152.96,
+    "id": "w360"
+  },
+  {
+    "text": "i",
+    "start": 152.96,
+    "end": 152.97,
+    "id": "w361"
+  },
+  {
+    "text": "respondre",
+    "start": 153.01,
+    "end": 153.52,
+    "id": "w362"
+  },
+  {
+    "text": "de",
+    "start": 153.52,
+    "end": 153.67,
+    "id": "w363"
+  },
+  {
+    "text": "manera",
+    "start": 153.67,
+    "end": 154.12,
+    "id": "w364"
+  },
+  {
+    "text": "més",
+    "start": 154.12,
+    "end": 154.34,
+    "id": "w365"
+  },
+  {
+    "text": "ràpida",
+    "start": 154.34,
+    "end": 154.8,
+    "id": "w366"
+  },
+  {
+    "text": "i",
+    "start": 154.8,
+    "end": 154.84,
+    "id": "w367"
+  },
+  {
+    "text": "més",
+    "start": 154.84,
+    "end": 155.07,
+    "id": "w368"
+  },
+  {
+    "text": "eficaç.",
+    "start": 155.07,
+    "end": 155.74,
+    "id": "w369"
+  }
+]
