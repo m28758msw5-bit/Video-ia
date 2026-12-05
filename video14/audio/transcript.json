@@ -1,0 +1,1298 @@
+[
+  {
+    "text": "El",
+    "start": 0.11,
+    "end": 0.12,
+    "id": "w0"
+  },
+  {
+    "text": "xarampió",
+    "start": 0.12,
+    "end": 0.6,
+    "id": "w1"
+  },
+  {
+    "text": "és",
+    "start": 0.6,
+    "end": 0.72,
+    "id": "w2"
+  },
+  {
+    "text": "una",
+    "start": 0.72,
+    "end": 0.87,
+    "id": "w3"
+  },
+  {
+    "text": "de",
+    "start": 0.91,
+    "end": 1.02,
+    "id": "w4"
+  },
+  {
+    "text": "les",
+    "start": 1.02,
+    "end": 1.2,
+    "id": "w5"
+  },
+  {
+    "text": "infeccions",
+    "start": 1.2,
+    "end": 1.87,
+    "id": "w6"
+  },
+  {
+    "text": "més",
+    "start": 1.98,
+    "end": 2.07,
+    "id": "w7"
+  },
+  {
+    "text": "contagioses",
+    "start": 2.07,
+    "end": 2.76,
+    "id": "w8"
+  },
+  {
+    "text": "que",
+    "start": 2.84,
+    "end": 2.95,
+    "id": "w9"
+  },
+  {
+    "text": "existeixen.",
+    "start": 2.95,
+    "end": 3.58,
+    "id": "w10"
+  },
+  {
+    "text": "De",
+    "start": 3.58,
+    "end": 4.04,
+    "id": "w11"
+  },
+  {
+    "text": "fet,",
+    "start": 4.04,
+    "end": 4.15,
+    "id": "w12"
+  },
+  {
+    "text": "el",
+    "start": 4.15,
+    "end": 4.3,
+    "id": "w13"
+  },
+  {
+    "text": "virus",
+    "start": 4.3,
+    "end": 4.67,
+    "id": "w14"
+  },
+  {
+    "text": "pot",
+    "start": 4.67,
+    "end": 4.89,
+    "id": "w15"
+  },
+  {
+    "text": "continuar",
+    "start": 4.89,
+    "end": 5.56,
+    "id": "w16"
+  },
+  {
+    "text": "present",
+    "start": 5.56,
+    "end": 6.08,
+    "id": "w17"
+  },
+  {
+    "text": "a",
+    "start": 6.08,
+    "end": 6.15,
+    "id": "w18"
+  },
+  {
+    "text": "l'aire",
+    "start": 6.15,
+    "end": 6.64,
+    "id": "w19"
+  },
+  {
+    "text": "d'un",
+    "start": 6.64,
+    "end": 6.88,
+    "id": "w20"
+  },
+  {
+    "text": "espai",
+    "start": 6.95,
+    "end": 7.17,
+    "id": "w21"
+  },
+  {
+    "text": "tancat",
+    "start": 7.3,
+    "end": 7.72,
+    "id": "w22"
+  },
+  {
+    "text": "fins",
+    "start": 7.85,
+    "end": 8.01,
+    "id": "w23"
+  },
+  {
+    "text": "a",
+    "start": 8.02,
+    "end": 8.09,
+    "id": "w24"
+  },
+  {
+    "text": "dues",
+    "start": 8.09,
+    "end": 8.37,
+    "id": "w25"
+  },
+  {
+    "text": "hores",
+    "start": 8.37,
+    "end": 8.72,
+    "id": "w26"
+  },
+  {
+    "text": "després",
+    "start": 8.72,
+    "end": 9.22,
+    "id": "w27"
+  },
+  {
+    "text": "que",
+    "start": 9.22,
+    "end": 9.43,
+    "id": "w28"
+  },
+  {
+    "text": "la",
+    "start": 9.43,
+    "end": 9.57,
+    "id": "w29"
+  },
+  {
+    "text": "persona",
+    "start": 9.57,
+    "end": 10.07,
+    "id": "w30"
+  },
+  {
+    "text": "infectada",
+    "start": 10.07,
+    "end": 10.71,
+    "id": "w31"
+  },
+  {
+    "text": "n'hagi",
+    "start": 10.71,
+    "end": 11.13,
+    "id": "w32"
+  },
+  {
+    "text": "marxat.",
+    "start": 11.13,
+    "end": 11.86,
+    "id": "w33"
+  },
+  {
+    "text": "A",
+    "start": 11.86,
+    "end": 12.05,
+    "id": "w34"
+  },
+  {
+    "text": "més,",
+    "start": 12.05,
+    "end": 12.24,
+    "id": "w35"
+  },
+  {
+    "text": "es",
+    "start": 12.24,
+    "end": 12.43,
+    "id": "w36"
+  },
+  {
+    "text": "pot",
+    "start": 12.43,
+    "end": 12.58,
+    "id": "w37"
+  },
+  {
+    "text": "transmetre",
+    "start": 12.58,
+    "end": 13.24,
+    "id": "w38"
+  },
+  {
+    "text": "abans",
+    "start": 13.24,
+    "end": 13.56,
+    "id": "w39"
+  },
+  {
+    "text": "que",
+    "start": 13.56,
+    "end": 13.73,
+    "id": "w40"
+  },
+  {
+    "text": "apareguin",
+    "start": 13.77,
+    "end": 14.36,
+    "id": "w41"
+  },
+  {
+    "text": "les",
+    "start": 14.36,
+    "end": 14.56,
+    "id": "w42"
+  },
+  {
+    "text": "taques",
+    "start": 14.56,
+    "end": 14.92,
+    "id": "w43"
+  },
+  {
+    "text": "a",
+    "start": 14.96,
+    "end": 15.01,
+    "id": "w44"
+  },
+  {
+    "text": "la",
+    "start": 15.01,
+    "end": 15.08,
+    "id": "w45"
+  },
+  {
+    "text": "pell,",
+    "start": 15.14,
+    "end": 15.64,
+    "id": "w46"
+  },
+  {
+    "text": "cosa",
+    "start": 15.64,
+    "end": 15.97,
+    "id": "w47"
+  },
+  {
+    "text": "que",
+    "start": 15.97,
+    "end": 16.09,
+    "id": "w48"
+  },
+  {
+    "text": "facilita",
+    "start": 16.11,
+    "end": 16.6,
+    "id": "w49"
+  },
+  {
+    "text": "que",
+    "start": 16.6,
+    "end": 16.79,
+    "id": "w50"
+  },
+  {
+    "text": "s'estengui",
+    "start": 16.79,
+    "end": 17.38,
+    "id": "w51"
+  },
+  {
+    "text": "sense",
+    "start": 17.53,
+    "end": 17.73,
+    "id": "w52"
+  },
+  {
+    "text": "que",
+    "start": 17.84,
+    "end": 17.96,
+    "id": "w53"
+  },
+  {
+    "text": "les",
+    "start": 17.96,
+    "end": 18.14,
+    "id": "w54"
+  },
+  {
+    "text": "persones",
+    "start": 18.14,
+    "end": 18.62,
+    "id": "w55"
+  },
+  {
+    "text": "sàpiguen",
+    "start": 18.7,
+    "end": 19.22,
+    "id": "w56"
+  },
+  {
+    "text": "que",
+    "start": 19.22,
+    "end": 19.4,
+    "id": "w57"
+  },
+  {
+    "text": "hi",
+    "start": 19.4,
+    "end": 19.44,
+    "id": "w58"
+  },
+  {
+    "text": "ha",
+    "start": 19.54,
+    "end": 19.67,
+    "id": "w59"
+  },
+  {
+    "text": "hagut",
+    "start": 19.86,
+    "end": 19.99,
+    "id": "w60"
+  },
+  {
+    "text": "una",
+    "start": 19.99,
+    "end": 20.18,
+    "id": "w61"
+  },
+  {
+    "text": "exposició.",
+    "start": 20.18,
+    "end": 20.98,
+    "id": "w62"
+  },
+  {
+    "text": "La",
+    "start": 20.98,
+    "end": 21.465,
+    "id": "w63"
+  },
+  {
+    "text": "vacuna",
+    "start": 21.465,
+    "end": 21.95,
+    "id": "w64"
+  },
+  {
+    "text": "triple-avirica",
+    "start": 21.95,
+    "end": 22.77,
+    "id": "w65"
+  },
+  {
+    "text": "que",
+    "start": 22.77,
+    "end": 23.01,
+    "id": "w66"
+  },
+  {
+    "text": "hem",
+    "start": 23.01,
+    "end": 23.24,
+    "id": "w67"
+  },
+  {
+    "text": "comentat",
+    "start": 23.24,
+    "end": 23.9,
+    "id": "w68"
+  },
+  {
+    "text": "anteriorment",
+    "start": 23.9,
+    "end": 24.96,
+    "id": "w69"
+  },
+  {
+    "text": "és",
+    "start": 24.96,
+    "end": 24.97,
+    "id": "w70"
+  },
+  {
+    "text": "molt",
+    "start": 25.1,
+    "end": 25.35,
+    "id": "w71"
+  },
+  {
+    "text": "eficaç",
+    "start": 25.35,
+    "end": 25.73,
+    "id": "w72"
+  },
+  {
+    "text": "contra",
+    "start": 25.87,
+    "end": 26.12,
+    "id": "w73"
+  },
+  {
+    "text": "el",
+    "start": 26.12,
+    "end": 26.25,
+    "id": "w74"
+  },
+  {
+    "text": "xarampió.",
+    "start": 26.25,
+    "end": 26.96,
+    "id": "w75"
+  },
+  {
+    "text": "Una",
+    "start": 27.11,
+    "end": 27.23,
+    "id": "w76"
+  },
+  {
+    "text": "dosi",
+    "start": 27.25,
+    "end": 27.52,
+    "id": "w77"
+  },
+  {
+    "text": "protegeix",
+    "start": 27.53,
+    "end": 28.22,
+    "id": "w78"
+  },
+  {
+    "text": "aproximadament",
+    "start": 28.22,
+    "end": 29.3,
+    "id": "w79"
+  },
+  {
+    "text": "el",
+    "start": 29.3,
+    "end": 29.45,
+    "id": "w80"
+  },
+  {
+    "text": "93%",
+    "start": 29.45,
+    "end": 29.99,
+    "id": "w81"
+  },
+  {
+    "text": "de",
+    "start": 29.99,
+    "end": 30.13,
+    "id": "w82"
+  },
+  {
+    "text": "les",
+    "start": 30.16,
+    "end": 30.37,
+    "id": "w83"
+  },
+  {
+    "text": "persones,",
+    "start": 30.37,
+    "end": 31.16,
+    "id": "w84"
+  },
+  {
+    "text": "mentre",
+    "start": 31.16,
+    "end": 31.97,
+    "id": "w85"
+  },
+  {
+    "text": "que",
+    "start": 31.97,
+    "end": 31.99,
+    "id": "w86"
+  },
+  {
+    "text": "amb",
+    "start": 31.99,
+    "end": 32.24,
+    "id": "w87"
+  },
+  {
+    "text": "dues",
+    "start": 32.24,
+    "end": 32.57,
+    "id": "w88"
+  },
+  {
+    "text": "dosis",
+    "start": 32.57,
+    "end": 32.98,
+    "id": "w89"
+  },
+  {
+    "text": "la",
+    "start": 32.98,
+    "end": 33.1,
+    "id": "w90"
+  },
+  {
+    "text": "protecció",
+    "start": 33.14,
+    "end": 33.89,
+    "id": "w91"
+  },
+  {
+    "text": "augmenta",
+    "start": 33.89,
+    "end": 34.55,
+    "id": "w92"
+  },
+  {
+    "text": "fins",
+    "start": 34.55,
+    "end": 34.87,
+    "id": "w93"
+  },
+  {
+    "text": "al",
+    "start": 34.88,
+    "end": 35.02,
+    "id": "w94"
+  },
+  {
+    "text": "97%.",
+    "start": 35.12,
+    "end": 35.96,
+    "id": "w95"
+  },
+  {
+    "text": "Per",
+    "start": 36.07,
+    "end": 36.15,
+    "id": "w96"
+  },
+  {
+    "text": "això",
+    "start": 36.15,
+    "end": 36.4,
+    "id": "w97"
+  },
+  {
+    "text": "és",
+    "start": 36.4,
+    "end": 36.52,
+    "id": "w98"
+  },
+  {
+    "text": "important",
+    "start": 36.52,
+    "end": 37.09,
+    "id": "w99"
+  },
+  {
+    "text": "completar",
+    "start": 37.09,
+    "end": 37.65,
+    "id": "w100"
+  },
+  {
+    "text": "la",
+    "start": 37.65,
+    "end": 37.77,
+    "id": "w101"
+  },
+  {
+    "text": "pauta",
+    "start": 37.77,
+    "end": 38.08,
+    "id": "w102"
+  },
+  {
+    "text": "de",
+    "start": 38.08,
+    "end": 38.2,
+    "id": "w103"
+  },
+  {
+    "text": "vacunació",
+    "start": 38.2,
+    "end": 38.72,
+    "id": "w104"
+  },
+  {
+    "text": "recomanada.",
+    "start": 38.8,
+    "end": 39.54,
+    "id": "w105"
+  },
+  {
+    "text": "La",
+    "start": 39.54,
+    "end": 39.923,
+    "id": "w106"
+  },
+  {
+    "text": "vacuna",
+    "start": 39.923,
+    "end": 40.307,
+    "id": "w107"
+  },
+  {
+    "text": "no",
+    "start": 40.307,
+    "end": 40.69,
+    "id": "w108"
+  },
+  {
+    "text": "ofereix",
+    "start": 40.69,
+    "end": 41.03,
+    "id": "w109"
+  },
+  {
+    "text": "una",
+    "start": 41.03,
+    "end": 41.27,
+    "id": "w110"
+  },
+  {
+    "text": "protecció",
+    "start": 41.27,
+    "end": 41.98,
+    "id": "w111"
+  },
+  {
+    "text": "del",
+    "start": 42.03,
+    "end": 42.1,
+    "id": "w112"
+  },
+  {
+    "text": "100%.",
+    "start": 42.25,
+    "end": 43.34,
+    "id": "w113"
+  },
+  {
+    "text": "Per",
+    "start": 43.47,
+    "end": 43.52,
+    "id": "w114"
+  },
+  {
+    "text": "això,",
+    "start": 43.52,
+    "end": 43.83,
+    "id": "w115"
+  },
+  {
+    "text": "en",
+    "start": 43.83,
+    "end": 43.93,
+    "id": "w116"
+  },
+  {
+    "text": "alguns",
+    "start": 43.93,
+    "end": 44.23,
+    "id": "w117"
+  },
+  {
+    "text": "casos,",
+    "start": 44.27,
+    "end": 44.6,
+    "id": "w118"
+  },
+  {
+    "text": "una",
+    "start": 44.6,
+    "end": 44.76,
+    "id": "w119"
+  },
+  {
+    "text": "persona",
+    "start": 44.76,
+    "end": 45.14,
+    "id": "w120"
+  },
+  {
+    "text": "vacunada",
+    "start": 45.14,
+    "end": 45.53,
+    "id": "w121"
+  },
+  {
+    "text": "pot",
+    "start": 45.59,
+    "end": 45.7,
+    "id": "w122"
+  },
+  {
+    "text": "arribar",
+    "start": 45.74,
+    "end": 46.08,
+    "id": "w123"
+  },
+  {
+    "text": "a",
+    "start": 46.08,
+    "end": 46.12,
+    "id": "w124"
+  },
+  {
+    "text": "infectar-se.",
+    "start": 46.14,
+    "end": 46.94,
+    "id": "w125"
+  },
+  {
+    "text": "Tot",
+    "start": 46.94,
+    "end": 47.215,
+    "id": "w126"
+  },
+  {
+    "text": "i",
+    "start": 47.215,
+    "end": 47.49,
+    "id": "w127"
+  },
+  {
+    "text": "així,",
+    "start": 47.49,
+    "end": 47.65,
+    "id": "w128"
+  },
+  {
+    "text": "habitualment",
+    "start": 47.66,
+    "end": 48.54,
+    "id": "w129"
+  },
+  {
+    "text": "presenta",
+    "start": 48.54,
+    "end": 49.12,
+    "id": "w130"
+  },
+  {
+    "text": "una",
+    "start": 49.12,
+    "end": 49.25,
+    "id": "w131"
+  },
+  {
+    "text": "malaltia",
+    "start": 49.36,
+    "end": 49.92,
+    "id": "w132"
+  },
+  {
+    "text": "més",
+    "start": 49.92,
+    "end": 50.14,
+    "id": "w133"
+  },
+  {
+    "text": "lleu",
+    "start": 50.14,
+    "end": 50.5,
+    "id": "w134"
+  },
+  {
+    "text": "i",
+    "start": 50.5,
+    "end": 50.55,
+    "id": "w135"
+  },
+  {
+    "text": "té",
+    "start": 50.64,
+    "end": 50.66,
+    "id": "w136"
+  },
+  {
+    "text": "menys",
+    "start": 50.66,
+    "end": 50.94,
+    "id": "w137"
+  },
+  {
+    "text": "probabilitats",
+    "start": 50.94,
+    "end": 51.67,
+    "id": "w138"
+  },
+  {
+    "text": "de",
+    "start": 51.67,
+    "end": 51.78,
+    "id": "w139"
+  },
+  {
+    "text": "patir",
+    "start": 51.78,
+    "end": 52.06,
+    "id": "w140"
+  },
+  {
+    "text": "complicacions.",
+    "start": 52.06,
+    "end": 53.02,
+    "id": "w141"
+  },
+  {
+    "text": "Això",
+    "start": 53.21,
+    "end": 53.3,
+    "id": "w142"
+  },
+  {
+    "text": "demostra",
+    "start": 53.3,
+    "end": 53.84,
+    "id": "w143"
+  },
+  {
+    "text": "que",
+    "start": 53.85,
+    "end": 54.06,
+    "id": "w144"
+  },
+  {
+    "text": "la",
+    "start": 54.06,
+    "end": 54.2,
+    "id": "w145"
+  },
+  {
+    "text": "memòria",
+    "start": 54.2,
+    "end": 54.62,
+    "id": "w146"
+  },
+  {
+    "text": "immunològica",
+    "start": 54.77,
+    "end": 55.54,
+    "id": "w147"
+  },
+  {
+    "text": "no",
+    "start": 55.54,
+    "end": 55.67,
+    "id": "w148"
+  },
+  {
+    "text": "sempre",
+    "start": 55.67,
+    "end": 56.05,
+    "id": "w149"
+  },
+  {
+    "text": "impedeix",
+    "start": 56.05,
+    "end": 56.58,
+    "id": "w150"
+  },
+  {
+    "text": "completament,",
+    "start": 56.58,
+    "end": 56.98,
+    "id": "w151"
+  },
+  {
+    "text": "la",
+    "start": 57.11,
+    "end": 57.2,
+    "id": "w152"
+  },
+  {
+    "text": "infecció,",
+    "start": 57.2,
+    "end": 58.2,
+    "id": "w153"
+  },
+  {
+    "text": "però",
+    "start": 58.2,
+    "end": 58.47,
+    "id": "w154"
+  },
+  {
+    "text": "sí",
+    "start": 58.47,
+    "end": 58.52,
+    "id": "w155"
+  },
+  {
+    "text": "que",
+    "start": 58.67,
+    "end": 58.8,
+    "id": "w156"
+  },
+  {
+    "text": "pot",
+    "start": 58.8,
+    "end": 59,
+    "id": "w157"
+  },
+  {
+    "text": "ajudar",
+    "start": 59,
+    "end": 59.41,
+    "id": "w158"
+  },
+  {
+    "text": "a",
+    "start": 59.41,
+    "end": 59.47,
+    "id": "w159"
+  },
+  {
+    "text": "controlar-la",
+    "start": 59.47,
+    "end": 60.28,
+    "id": "w160"
+  },
+  {
+    "text": "millor.",
+    "start": 60.28,
+    "end": 60.7,
+    "id": "w161"
+  },
+  {
+    "text": "La",
+    "start": 61.07,
+    "end": 61.1,
+    "id": "w162"
+  },
+  {
+    "text": "vacunació",
+    "start": 61.1,
+    "end": 61.72,
+    "id": "w163"
+  },
+  {
+    "text": "no",
+    "start": 61.73,
+    "end": 61.83,
+    "id": "w164"
+  },
+  {
+    "text": "protegeix",
+    "start": 61.87,
+    "end": 62.48,
+    "id": "w165"
+  },
+  {
+    "text": "únicament",
+    "start": 62.57,
+    "end": 63.12,
+    "id": "w166"
+  },
+  {
+    "text": "la",
+    "start": 63.13,
+    "end": 63.27,
+    "id": "w167"
+  },
+  {
+    "text": "persona",
+    "start": 63.27,
+    "end": 63.72,
+    "id": "w168"
+  },
+  {
+    "text": "que",
+    "start": 63.8,
+    "end": 63.97,
+    "id": "w169"
+  },
+  {
+    "text": "rep",
+    "start": 63.97,
+    "end": 64.09,
+    "id": "w170"
+  },
+  {
+    "text": "la",
+    "start": 64.22,
+    "end": 64.32,
+    "id": "w171"
+  },
+  {
+    "text": "vacuna.",
+    "start": 64.32,
+    "end": 65,
+    "id": "w172"
+  },
+  {
+    "text": "Quan",
+    "start": 65.11,
+    "end": 65.27,
+    "id": "w173"
+  },
+  {
+    "text": "una",
+    "start": 65.28,
+    "end": 65.49,
+    "id": "w174"
+  },
+  {
+    "text": "gran",
+    "start": 65.49,
+    "end": 65.76,
+    "id": "w175"
+  },
+  {
+    "text": "part",
+    "start": 65.77,
+    "end": 66.05,
+    "id": "w176"
+  },
+  {
+    "text": "de",
+    "start": 66.05,
+    "end": 66.19,
+    "id": "w177"
+  },
+  {
+    "text": "la",
+    "start": 66.19,
+    "end": 66.33,
+    "id": "w178"
+  },
+  {
+    "text": "població",
+    "start": 66.33,
+    "end": 66.87,
+    "id": "w179"
+  },
+  {
+    "text": "està",
+    "start": 66.98,
+    "end": 67.16,
+    "id": "w180"
+  },
+  {
+    "text": "immunitzada,",
+    "start": 67.23,
+    "end": 68,
+    "id": "w181"
+  },
+  {
+    "text": "el",
+    "start": 68.11,
+    "end": 68.14,
+    "id": "w182"
+  },
+  {
+    "text": "virus",
+    "start": 68.14,
+    "end": 68.49,
+    "id": "w183"
+  },
+  {
+    "text": "té",
+    "start": 68.52,
+    "end": 68.64,
+    "id": "w184"
+  },
+  {
+    "text": "més",
+    "start": 68.64,
+    "end": 68.86,
+    "id": "w185"
+  },
+  {
+    "text": "dificultats",
+    "start": 68.86,
+    "end": 69.52,
+    "id": "w186"
+  },
+  {
+    "text": "per",
+    "start": 69.67,
+    "end": 69.87,
+    "id": "w187"
+  },
+  {
+    "text": "circular",
+    "start": 69.98,
+    "end": 70.5,
+    "id": "w188"
+  },
+  {
+    "text": "i",
+    "start": 70.5,
+    "end": 70.57,
+    "id": "w189"
+  },
+  {
+    "text": "trobar",
+    "start": 70.57,
+    "end": 70.99,
+    "id": "w190"
+  },
+  {
+    "text": "persones",
+    "start": 70.99,
+    "end": 71.57,
+    "id": "w191"
+  },
+  {
+    "text": "susceptibles",
+    "start": 71.57,
+    "end": 72.42,
+    "id": "w192"
+  },
+  {
+    "text": "d'infectar.",
+    "start": 72.5,
+    "end": 73.39,
+    "id": "w193"
+  },
+  {
+    "text": "Això",
+    "start": 73.51,
+    "end": 73.63,
+    "id": "w194"
+  },
+  {
+    "text": "també",
+    "start": 73.65,
+    "end": 73.94,
+    "id": "w195"
+  },
+  {
+    "text": "ajuda",
+    "start": 73.94,
+    "end": 74.24,
+    "id": "w196"
+  },
+  {
+    "text": "a",
+    "start": 74.24,
+    "end": 74.27,
+    "id": "w197"
+  },
+  {
+    "text": "protegir",
+    "start": 74.31,
+    "end": 74.78,
+    "id": "w198"
+  },
+  {
+    "text": "persones",
+    "start": 74.78,
+    "end": 75.27,
+    "id": "w199"
+  },
+  {
+    "text": "que",
+    "start": 75.38,
+    "end": 75.52,
+    "id": "w200"
+  },
+  {
+    "text": "no",
+    "start": 75.52,
+    "end": 75.68,
+    "id": "w201"
+  },
+  {
+    "text": "poden",
+    "start": 75.68,
+    "end": 76.07,
+    "id": "w202"
+  },
+  {
+    "text": "rebre",
+    "start": 76.07,
+    "end": 76.48,
+    "id": "w203"
+  },
+  {
+    "text": "determinades",
+    "start": 76.48,
+    "end": 77.26,
+    "id": "w204"
+  },
+  {
+    "text": "vacunes,",
+    "start": 77.43,
+    "end": 77.82,
+    "id": "w205"
+  },
+  {
+    "text": "com",
+    "start": 77.97,
+    "end": 78.09,
+    "id": "w206"
+  },
+  {
+    "text": "alguns",
+    "start": 78.11,
+    "end": 78.55,
+    "id": "w207"
+  },
+  {
+    "text": "pacients",
+    "start": 78.55,
+    "end": 79.16,
+    "id": "w208"
+  },
+  {
+    "text": "amb",
+    "start": 79.16,
+    "end": 79.38,
+    "id": "w209"
+  },
+  {
+    "text": "immunodeficiències.",
+    "start": 79.47,
+    "end": 81.03,
+    "id": "w210"
+  },
+  {
+    "text": "Aquest",
+    "start": 81.17,
+    "end": 81.52,
+    "id": "w211"
+  },
+  {
+    "text": "fenomen",
+    "start": 81.52,
+    "end": 82.06,
+    "id": "w212"
+  },
+  {
+    "text": "s'anomena",
+    "start": 82.06,
+    "end": 82.74,
+    "id": "w213"
+  },
+  {
+    "text": "immunitat",
+    "start": 82.74,
+    "end": 83.4,
+    "id": "w214"
+  },
+  {
+    "text": "col·lectiva.",
+    "start": 83.44,
+    "end": 84.59,
+    "id": "w215"
+  }
+]
