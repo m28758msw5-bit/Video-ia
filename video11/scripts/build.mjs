@@ -102,7 +102,7 @@ function chipH(id, text, x, y, a, b, cls = "") { ovl += `<div class="chip ${cls}
   s += C("s2n", "neu", -200, 820, 0.55) + C("s2m", "mac", 2120, 800, 0.45);
   scene("s2", DEFS + s);
   sceneT("s2", 7.8, 13.9);
-  vs.forEach((_, i) => J(`tl.to("#mv-s2v${i}",{y:${i % 2 ? 40 : 60},rotation:40,duration:1.3,ease:"sine.inOut",yoyo:true,repeat:3},${7.9 + i * 0.15});`));
+  vs.forEach((_, i) => J(`tl.to("#mv-s2v${i}",{y:${i % 2 ? 40 : 60},rotation:40,duration:${i === 2 || i === 3 ? 0.6 : 1.3},ease:"sine.inOut",yoyo:true,repeat:${i === 2 || i === 3 ? 1 : 3}},${7.9 + i * 0.15});`));
   // dos virus travessen la barrera (entre dues cèl·lules)
   J(`tl.to("#mv-s2v2",{x:${820 - 790},y:${640 - 150},duration:1.6,ease:"power1.in"},10.6);tl.to("#mv-s2v3",{x:${1160 - 1110},y:${690 - 250},duration:1.6,ease:"power1.in"},10.9);`);
   J(`tl.to("#s2al",{opacity:1,duration:.3,yoyo:true,repeat:5,ease:"sine.inOut"},12.1);`);
@@ -168,14 +168,14 @@ function chipH(id, text, x, y, a, b, cls = "") { ovl += `<div class="chip ${cls}
   for (let i = 0; i < 6; i++) nb += `<circle cx="-190" cy="${-190 + i * 76}" r="14" fill="#fff" stroke="${INK}" stroke-width="5"/>`;
   nb += `<text y="-160" text-anchor="middle" font-family="Archivo Black,Inter" font-size="50" fill="${INK}">MEMÒRIA</text>`;
   for (let i = 0; i < 5; i++) nb += `<path d="M-140 ${-80 + i * 60} H140" stroke="#CBD5E1" stroke-width="5"/>`;
-  nb += `<path id="s5x" d="M-120 -90 L120 190 M120 -90 L-120 190" stroke="#DC2626" stroke-width="26" stroke-linecap="round" stroke-dasharray="380" stroke-dashoffset="760" fill="none"/>`;
+  nb += `<path id="s5x" d="M-120 -90 L120 190 M120 -90 L-120 190" stroke="#DC2626" stroke-width="26" stroke-linecap="round" stroke-dasharray="760" stroke-dashoffset="760" fill="none"/>`;
   s += mv("s5nb", 1440, 530, 1, nb, 0);
   scene("s5", DEFS + s);
   sceneT("s5", 34.8, 46.7);
   J(`tl.to("#s5nd",{rotation:2160,duration:6,ease:"power1.inOut"},35.0);`);
   J(`tl.to("#mv-s5sw",{x:-440,duration:.8,ease:"power2.inOut"},40.4);tl.fromTo("#mv-s5nb",{opacity:0,scale:.6},{opacity:1,scale:1,duration:.6,ease:"back.out(2)",immediateRender:false},40.8);tl.to("#s5x",{strokeDashoffset:0,duration:.8,ease:"power2.out"},42.4);`);
   chipH("cRap", "Ràpida i essencial", 960, 860, 36.0, 40.4, "big");
-  J(`tl.to("#cRap",{left:520,duration:.8,ease:"power2.inOut"},40.0);`);
+  J(`tl.to("#cRap",{x:-440,duration:.8,ease:"power2.inOut"},40.0);`);
   chipH("cNoM", "Sense memòria duradora", 1440, 860, 42.7, 46.6, "red");
 }
 // =============== S6 · Citocines (46.6–67.4) ===============
